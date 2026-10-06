@@ -67,7 +67,9 @@ and limits, including the targets that were not met and the negative results.
 - **Try it:** Bobcat 1.1 runs in the [Bobcat Space](https://huggingface.co/spaces/sanghwa-na/bobcat), in the browser, with no key
   (long states included); Bobcat Flash, the fast tier for short states, in the
   [Bobcat Flash Space](https://huggingface.co/spaces/sanghwa-na/bobcat-flash).
-- **Demos:** see the [blog post](https://foxl.ai/blog/bobcat-typed-decisions).
+- **Demos:** see the [blog post](https://foxl.ai/blog/bobcat-typed-decisions), and
+  [Bobcat Plays Pokémon Gold](https://foxl.ai/blog/bobcat-plays-pokemon-gold) (code and logs in
+  [`demos/pokemon`](demos/pokemon)).
 
 ## Quickstart
 

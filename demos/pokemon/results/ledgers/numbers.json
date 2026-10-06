@@ -1,0 +1,525 @@
+{
+ "pending": false,
+ "commit": [
+  "6c233f1"
+ ],
+ "decisions": 4887,
+ "byKind": {
+  "overworld": 2245,
+  "battle": 2234,
+  "yes_no": 177,
+  "shop": 84,
+  "step": 41,
+  "menu": 39,
+  "lead": 30,
+  "catch": 13,
+  "learn_move": 10,
+  "teach": 8,
+  "teach_now": 4,
+  "list": 1,
+  "ball": 1
+ },
+ "badges": 16,
+ "hallOfFame": true,
+ "milestones": [
+  {
+   "name": "Elite Four",
+   "by_decision": 2491,
+   "hours": 0.44,
+   "frames": 2111351
+  },
+  {
+   "name": "Champion",
+   "by_decision": 2772,
+   "hours": 0.49,
+   "frames": 2342004
+  },
+  {
+   "name": "The ship to Kanto",
+   "by_decision": 3370,
+   "hours": 0.59,
+   "frames": 2912337
+  },
+  {
+   "name": "Red",
+   "by_decision": 4043,
+   "hours": 0.71,
+   "frames": 3505100
+  },
+  {
+   "name": "Ho-Oh",
+   "by_decision": 4884,
+   "hours": 0.86,
+   "frames": 4285097
+  }
+ ],
+ "roomEntries": {
+  "eliteFour": 12,
+  "champion": 7,
+  "hallOfFame": 0
+ },
+ "parts": [
+  {
+   "run": "rec03-6c233f1",
+   "from": 1,
+   "to": 4887,
+   "commit": "6c233f1"
+  }
+ ],
+ "gameHours": 19.9,
+ "hours": 0.86,
+ "inputTokens": 9015052,
+ "gpuUsd": 2.37,
+ "gpuUsdPerHour": 2.7648,
+ "atJevListUsd": 0.38,
+ "failedRequests": 0,
+ "watchdogBackouts": 2,
+ "msByKind": {
+  "overworld": {
+   "n": 2245,
+   "p50": 363.4,
+   "p95": 602.1
+  },
+  "battle": {
+   "n": 2234,
+   "p50": 109.2,
+   "p95": 403.2
+  },
+  "yes_no": {
+   "n": 177,
+   "p50": 130.3,
+   "p95": 343.9
+  },
+  "shop": {
+   "n": 84,
+   "p50": 181.7,
+   "p95": 412.8
+  },
+  "menu": {
+   "n": 39,
+   "p50": 99.6,
+   "p95": 322.8
+  },
+  "lead": {
+   "n": 30,
+   "p50": 205.9,
+   "p95": 522.3
+  },
+  "learn_move": {
+   "n": 10,
+   "p50": 147.2,
+   "p95": 386.8
+  },
+  "teach": {
+   "n": 8,
+   "p50": 122.8,
+   "p95": 197.9
+  },
+  "list": {
+   "n": 1,
+   "p50": 43.5,
+   "p95": 43.5
+  },
+  "ball": {
+   "n": 1,
+   "p50": 62.4,
+   "p95": 62.4
+  }
+ },
+ "overrides": {
+  "as_of_decision": 4887,
+  "yes_no_flipped": 6,
+  "same_answer_backed_out": 1,
+  "menu_run_backed_out": 0,
+  "same_menu_backed_out": 2,
+  "watchdog_backed_out": 2,
+  "unopened_menu_closed": 17,
+  "default_name": 1
+ },
+ "intentResumes": 1065,
+ "modelShare": 40.4,
+ "continued": null,
+ "bobcatShare": 79.0,
+ "badgeTimeline": [
+  {
+   "badges": 1,
+   "by_decision": 200,
+   "hours": 0.03,
+   "input_tokens": 262995,
+   "place": "32번 도로"
+  },
+  {
+   "badges": 2,
+   "by_decision": 400,
+   "hours": 0.07,
+   "input_tokens": 592812,
+   "place": "너도밤나무 숲"
+  },
+  {
+   "badges": 3,
+   "by_decision": 600,
+   "hours": 0.1,
+   "input_tokens": 955496,
+   "place": "금빛시티"
+  },
+  {
+   "badges": 4,
+   "by_decision": 1000,
+   "hours": 0.17,
+   "input_tokens": 1729034,
+   "place": "담청등대 5층"
+  },
+  {
+   "badges": 5,
+   "by_decision": 1300,
+   "hours": 0.22,
+   "input_tokens": 2212940,
+   "place": "41번 도로"
+  },
+  {
+   "badges": 6,
+   "by_decision": 1400,
+   "hours": 0.24,
+   "input_tokens": 2416341,
+   "place": "절구산"
+  },
+  {
+   "badges": 7,
+   "by_decision": 1700,
+   "hours": 0.29,
+   "input_tokens": 2946253,
+   "place": "42번 도로"
+  },
+  {
+   "badges": 8,
+   "by_decision": 2300,
+   "hours": 0.4,
+   "input_tokens": 4320698,
+   "place": "연두마을"
+  },
+  {
+   "badges": 10,
+   "by_decision": 3500,
+   "hours": 0.61,
+   "input_tokens": 6227658,
+   "place": "무지개시티 체육관"
+  },
+  {
+   "badges": 11,
+   "by_decision": 3600,
+   "hours": 0.63,
+   "input_tokens": 6393328,
+   "place": "연분홍시티 체육관"
+  },
+  {
+   "badges": 12,
+   "by_decision": 3700,
+   "hours": 0.65,
+   "input_tokens": 6611271,
+   "place": "블루시티 체육관"
+  },
+  {
+   "badges": 13,
+   "by_decision": 3800,
+   "hours": 0.67,
+   "input_tokens": 6834176,
+   "place": "회색시티"
+  },
+  {
+   "badges": 14,
+   "by_decision": 3900,
+   "hours": 0.69,
+   "input_tokens": 7031069,
+   "place": "쌍둥이섬 체육관"
+  },
+  {
+   "badges": 15,
+   "by_decision": 4000,
+   "hours": 0.7,
+   "input_tokens": 7215472,
+   "place": "상록시티 체육관"
+  },
+  {
+   "badges": 16,
+   "by_decision": 4100,
+   "hours": 0.72,
+   "input_tokens": 7396009,
+   "place": "은빛 산 동굴 3"
+  }
+ ],
+ "party": [
+  {
+   "species": "Typhlosion",
+   "level": 93
+  },
+  {
+   "species": "Togetic",
+   "level": 30
+  },
+  {
+   "species": "Mareep",
+   "level": 8
+  },
+  {
+   "species": "Slowpoke",
+   "level": 10
+  },
+  {
+   "species": "Gyarados",
+   "level": 34
+  },
+  {
+   "species": "Ho Oh",
+   "level": 40
+  }
+ ],
+ "control": {
+  "decisions": 9517,
+  "badges": 0,
+  "distinctMaps": 15,
+  "run": "ctl01-6c233f1",
+  "milestones": []
+ },
+ "buttons": [],
+ "example": null,
+ "attempts": [],
+ "attemptNumber": 3,
+ "batch": [
+  {
+   "n": 3,
+   "commit": "6c233f1",
+   "decisions": 4887,
+   "badges": 16,
+   "hours": 0.86,
+   "hallOfFame": true
+  }
+ ],
+ "batchHallOfFame": 1,
+ "attemptsFigure": {
+  "title": "How far each frozen attempt got",
+  "dek": "0 other attempts, each from a new game at one commit, stopped where the harness met something it did not yet model; the fix became the next attempts' commit. Attempt 3 is the final run.",
+  "footnote": "Each earlier attempt was stopped by hand, when it stalled on a gap or when a development run had found a gap ahead of it. Badges are read from its last save."
+ },
+ "extras": {
+  "blackouts": 30,
+  "trainerWins": 229,
+  "red": true,
+  "hoOh": true,
+  "eliteFourWins": 42,
+  "champion": 0,
+  "catches": [
+   "꼬렛",
+   "메리프",
+   "야돈",
+   "신난다!",
+   "신난다!",
+   "갸라도스"
+  ],
+  "leadQuestions": 30,
+  "stepQuestions": 41,
+  "journeyExits": 0,
+  "badgeGameHours": [
+   {
+    "badges": 1,
+    "gameHours": 0.67
+   },
+   {
+    "badges": 2,
+    "gameHours": 1.66
+   },
+   {
+    "badges": 3,
+    "gameHours": 2.59
+   },
+   {
+    "badges": 4,
+    "gameHours": 3.79
+   },
+   {
+    "badges": 5,
+    "gameHours": 5.18
+   },
+   {
+    "badges": 6,
+    "gameHours": 5.47
+   },
+   {
+    "badges": 7,
+    "gameHours": 6.85
+   },
+   {
+    "badges": 8,
+    "gameHours": 8.78
+   },
+   {
+    "badges": 9,
+    "gameHours": 13.74
+   },
+   {
+    "badges": 10,
+    "gameHours": 13.84
+   },
+   {
+    "badges": 11,
+    "gameHours": 14.1
+   },
+   {
+    "badges": 12,
+    "gameHours": 14.59
+   },
+   {
+    "badges": 13,
+    "gameHours": 15.24
+   },
+   {
+    "badges": 14,
+    "gameHours": 15.49
+   },
+   {
+    "badges": 15,
+    "gameHours": 15.8
+   },
+   {
+    "badges": 16,
+    "gameHours": 16.12
+   }
+  ],
+  "gameHours": 19.9,
+  "parts": 1,
+  "hallOfFameEntries": 1,
+  "firstHallOfFameDecision": 3319,
+  "firstHallOfFameGameHours": 13.3
+ },
+ "progress": {
+  "title": "Badges against decisions",
+  "footnote": "Same harness commit for both. Bobcat: one run from a new game. Random: every Choice drawn uniformly, 9,517 decisions.",
+  "maxDecision": 5000,
+  "xTicks": [
+   0,
+   5000
+  ],
+  "bobcat": [
+   {
+    "decision": 0,
+    "badges": 0
+   },
+   {
+    "decision": 200,
+    "badges": 1
+   },
+   {
+    "decision": 400,
+    "badges": 2
+   },
+   {
+    "decision": 600,
+    "badges": 3
+   },
+   {
+    "decision": 1000,
+    "badges": 4
+   },
+   {
+    "decision": 1300,
+    "badges": 5
+   },
+   {
+    "decision": 1400,
+    "badges": 6
+   },
+   {
+    "decision": 1700,
+    "badges": 7
+   },
+   {
+    "decision": 2300,
+    "badges": 8
+   },
+   {
+    "decision": 3500,
+    "badges": 10
+   },
+   {
+    "decision": 3600,
+    "badges": 11
+   },
+   {
+    "decision": 3700,
+    "badges": 12
+   },
+   {
+    "decision": 3800,
+    "badges": 13
+   },
+   {
+    "decision": 3900,
+    "badges": 14
+   },
+   {
+    "decision": 4000,
+    "badges": 15
+   },
+   {
+    "decision": 4100,
+    "badges": 16
+   },
+   {
+    "decision": 4887,
+    "badges": 16
+   }
+  ],
+  "random": [
+   {
+    "decision": 0,
+    "badges": 0
+   },
+   {
+    "decision": 4887,
+    "badges": 0
+   }
+  ],
+  "endLabel": "16 badges, Red and Ho-Oh"
+ },
+ "tally": {
+  "title": "Who chose each overworld action",
+  "dek": "2,245 overworld actions in the game; 79.0% were Bobcat's own top choice.",
+  "footnote": "A loop rule is counted when it set Bobcat's top action aside; the action taken is then Bobcat's most probable remaining one or, when every action was set aside, the one done least lately. The harness's other fixed rules are listed in the post and counted in the log.",
+  "rows": [
+   {
+    "label": "Bobcat's top action",
+    "n": 1650,
+    "bobcat": true
+   },
+   {
+    "label": "Loop rule: the same action 4 times in 50",
+    "n": 303,
+    "bobcat": false
+   },
+   {
+    "label": "Loop rule: all set aside, least used",
+    "n": 146,
+    "bobcat": false
+   },
+   {
+    "label": "Bobcat's top action for where it chose to go",
+    "n": 124,
+    "bobcat": true
+   },
+   {
+    "label": "Loop rule: someone who repeats themselves",
+    "n": 12,
+    "bobcat": false
+   },
+   {
+    "label": "Loop rule: an exit that failed twice",
+    "n": 9,
+    "bobcat": false
+   },
+   {
+    "label": "Loop rule: nothing serves the destination",
+    "n": 1,
+    "bobcat": false
+   }
+  ]
+ }
+}

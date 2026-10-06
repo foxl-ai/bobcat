@@ -1,0 +1,82 @@
+{
+ "run": "ctl01-6c233f1",
+ "decisions": 9517,
+ "by_kind": {
+  "overworld": 5006,
+  "battle": 4406,
+  "shop": 60,
+  "yes_no": 27,
+  "menu": 14,
+  "learn_move": 3,
+  "step": 1
+ },
+ "overworld_decided": {
+  "bobcat_destination": 2257,
+  "bobcat_top_action": 1290,
+  "rule_repeat_person_or_sign": 946,
+  "rule_repeated_action": 416,
+  "rule_blocked_exit": 96,
+  "rule_no_action_serves_destination": 1
+ },
+ "overworld_share_bobcat": 0.7085,
+ "input_tokens": 0,
+ "at_jev_list_usd": 0.0,
+ "failed_requests": 0,
+ "wall_seconds": 3636.1,
+ "distinct_maps": 15,
+ "catch_questions": 0,
+ "journey_steps": 0,
+ "milestones": [],
+ "room_entries": {
+  "eliteFour": 0,
+  "champion": 0,
+  "hallOfFame": 0
+ },
+ "ms_by_kind": {
+  "overworld": {
+   "n": 5006,
+   "p50": 0.2,
+   "p95": 1.5
+  },
+  "battle": {
+   "n": 4406,
+   "p50": 0.1,
+   "p95": 0.1
+  },
+  "shop": {
+   "n": 60,
+   "p50": 0.1,
+   "p95": 0.1
+  },
+  "yes_no": {
+   "n": 27,
+   "p50": 0.1,
+   "p95": 0.1
+  },
+  "menu": {
+   "n": 14,
+   "p50": 0.1,
+   "p95": 0.1
+  },
+  "learn_move": {
+   "n": 3,
+   "p50": 0.1,
+   "p95": 0.1
+  }
+ },
+ "overrides": {
+  "as_of_decision": 9500,
+  "yes_no_flipped": 3,
+  "same_answer_backed_out": 0,
+  "menu_run_backed_out": 0,
+  "same_menu_backed_out": 1,
+  "watchdog_backed_out": 4,
+  "unopened_menu_closed": 1,
+  "default_name": 0
+ },
+ "intent_resumes": null,
+ "model_seconds": 2.7,
+ "watchdog_backouts": 4,
+ "badges": 0,
+ "badge_timeline": []
+}

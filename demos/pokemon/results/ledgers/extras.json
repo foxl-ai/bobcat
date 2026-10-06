@@ -1,0 +1,90 @@
+{
+ "blackouts": 30,
+ "trainerWins": 229,
+ "red": true,
+ "hoOh": true,
+ "eliteFourWins": 42,
+ "champion": 0,
+ "catches": [
+  "꼬렛",
+  "메리프",
+  "야돈",
+  "신난다!",
+  "신난다!",
+  "갸라도스"
+ ],
+ "leadQuestions": 30,
+ "stepQuestions": 41,
+ "journeyExits": 0,
+ "badgeGameHours": [
+  {
+   "badges": 1,
+   "gameHours": 0.67
+  },
+  {
+   "badges": 2,
+   "gameHours": 1.66
+  },
+  {
+   "badges": 3,
+   "gameHours": 2.59
+  },
+  {
+   "badges": 4,
+   "gameHours": 3.79
+  },
+  {
+   "badges": 5,
+   "gameHours": 5.18
+  },
+  {
+   "badges": 6,
+   "gameHours": 5.47
+  },
+  {
+   "badges": 7,
+   "gameHours": 6.85
+  },
+  {
+   "badges": 8,
+   "gameHours": 8.78
+  },
+  {
+   "badges": 9,
+   "gameHours": 13.74
+  },
+  {
+   "badges": 10,
+   "gameHours": 13.84
+  },
+  {
+   "badges": 11,
+   "gameHours": 14.1
+  },
+  {
+   "badges": 12,
+   "gameHours": 14.59
+  },
+  {
+   "badges": 13,
+   "gameHours": 15.24
+  },
+  {
+   "badges": 14,
+   "gameHours": 15.49
+  },
+  {
+   "badges": 15,
+   "gameHours": 15.8
+  },
+  {
+   "badges": 16,
+   "gameHours": 16.12
+  }
+ ],
+ "gameHours": 19.9,
+ "parts": 1,
+ "hallOfFameEntries": 1,
+ "firstHallOfFameDecision": 3319,
+ "firstHallOfFameGameHours": 13.3
+}

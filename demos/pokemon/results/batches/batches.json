@@ -1,0 +1,3850 @@
+{
+ "batches": [
+  {
+   "label": "A",
+   "commit": "13803fe",
+   "games": 20,
+   "reached16": 17,
+   "gameHoursAt16": {
+    "min": 17.12,
+    "median": 20.26,
+    "max": 25.98
+   },
+   "runs": [
+    {
+     "game": 1,
+     "run": "fy01-13803fe",
+     "reached16": true,
+     "wallHours": 4.55,
+     "inputTokens": 9667826,
+     "badges": 16,
+     "decisions": 5289,
+     "gameHours": 20.36,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 147,
+       "gameHours": 0.71
+      },
+      {
+       "badges": 2,
+       "decision": 305,
+       "gameHours": 1.48
+      },
+      {
+       "badges": 3,
+       "decision": 568,
+       "gameHours": 2.6
+      },
+      {
+       "badges": 4,
+       "decision": 797,
+       "gameHours": 3.52
+      },
+      {
+       "badges": 5,
+       "decision": 1161,
+       "gameHours": 5.29
+      },
+      {
+       "badges": 6,
+       "decision": 1216,
+       "gameHours": 5.54
+      },
+      {
+       "badges": 7,
+       "decision": 1786,
+       "gameHours": 7.26
+      },
+      {
+       "badges": 8,
+       "decision": 3193,
+       "gameHours": 11.98
+      },
+      {
+       "badges": 9,
+       "decision": 4631,
+       "gameHours": 17.8
+      },
+      {
+       "badges": 10,
+       "decision": 4653,
+       "gameHours": 17.88
+      },
+      {
+       "badges": 11,
+       "decision": 4756,
+       "gameHours": 18.19
+      },
+      {
+       "badges": 12,
+       "decision": 4847,
+       "gameHours": 18.71
+      },
+      {
+       "badges": 13,
+       "decision": 5036,
+       "gameHours": 19.58
+      },
+      {
+       "badges": 14,
+       "decision": 5123,
+       "gameHours": 19.87
+      },
+      {
+       "badges": 15,
+       "decision": 5234,
+       "gameHours": 20.16
+      },
+      {
+       "badges": 16,
+       "decision": 5289,
+       "gameHours": 20.36
+      }
+     ]
+    },
+    {
+     "game": 2,
+     "run": "fy02-13803fe",
+     "reached16": true,
+     "wallHours": 4.28,
+     "inputTokens": 9448326,
+     "badges": 16,
+     "decisions": 5075,
+     "gameHours": 20.26,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 153,
+       "gameHours": 0.68
+      },
+      {
+       "badges": 2,
+       "decision": 317,
+       "gameHours": 1.4
+      },
+      {
+       "badges": 3,
+       "decision": 537,
+       "gameHours": 2.41
+      },
+      {
+       "badges": 4,
+       "decision": 802,
+       "gameHours": 3.38
+      },
+      {
+       "badges": 5,
+       "decision": 1135,
+       "gameHours": 4.63
+      },
+      {
+       "badges": 6,
+       "decision": 1206,
+       "gameHours": 4.9
+      },
+      {
+       "badges": 7,
+       "decision": 1846,
+       "gameHours": 6.89
+      },
+      {
+       "badges": 8,
+       "decision": 3075,
+       "gameHours": 10.86
+      },
+      {
+       "badges": 9,
+       "decision": 4438,
+       "gameHours": 16.53
+      },
+      {
+       "badges": 10,
+       "decision": 4470,
+       "gameHours": 16.65
+      },
+      {
+       "badges": 11,
+       "decision": 4606,
+       "gameHours": 17.06
+      },
+      {
+       "badges": 12,
+       "decision": 4700,
+       "gameHours": 18.79
+      },
+      {
+       "badges": 13,
+       "decision": 4845,
+       "gameHours": 19.57
+      },
+      {
+       "badges": 14,
+       "decision": 4922,
+       "gameHours": 19.84
+      },
+      {
+       "badges": 15,
+       "decision": 5042,
+       "gameHours": 20.11
+      },
+      {
+       "badges": 16,
+       "decision": 5075,
+       "gameHours": 20.26
+      }
+     ]
+    },
+    {
+     "game": 3,
+     "run": "fy03-13803fe",
+     "reached16": true,
+     "wallHours": 4.1,
+     "inputTokens": 8675554,
+     "badges": 16,
+     "decisions": 4876,
+     "gameHours": 18.44,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 194,
+       "gameHours": 0.88
+      },
+      {
+       "badges": 2,
+       "decision": 520,
+       "gameHours": 2.31
+      },
+      {
+       "badges": 3,
+       "decision": 649,
+       "gameHours": 2.88
+      },
+      {
+       "badges": 4,
+       "decision": 1047,
+       "gameHours": 4.03
+      },
+      {
+       "badges": 5,
+       "decision": 1598,
+       "gameHours": 6.09
+      },
+      {
+       "badges": 6,
+       "decision": 1671,
+       "gameHours": 6.41
+      },
+      {
+       "badges": 7,
+       "decision": 2221,
+       "gameHours": 8.35
+      },
+      {
+       "badges": 8,
+       "decision": 3041,
+       "gameHours": 11.0
+      },
+      {
+       "badges": 9,
+       "decision": 4022,
+       "gameHours": 15.19
+      },
+      {
+       "badges": 10,
+       "decision": 4151,
+       "gameHours": 15.51
+      },
+      {
+       "badges": 11,
+       "decision": 4232,
+       "gameHours": 15.78
+      },
+      {
+       "badges": 12,
+       "decision": 4383,
+       "gameHours": 16.48
+      },
+      {
+       "badges": 13,
+       "decision": 4604,
+       "gameHours": 17.51
+      },
+      {
+       "badges": 14,
+       "decision": 4684,
+       "gameHours": 17.83
+      },
+      {
+       "badges": 15,
+       "decision": 4806,
+       "gameHours": 18.16
+      },
+      {
+       "badges": 16,
+       "decision": 4876,
+       "gameHours": 18.44
+      }
+     ]
+    },
+    {
+     "game": 4,
+     "run": "fy04-13803fe",
+     "reached16": true,
+     "wallHours": 5.01,
+     "inputTokens": 10214644,
+     "badges": 16,
+     "decisions": 5700,
+     "gameHours": 22.89,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 190,
+       "gameHours": 0.86
+      },
+      {
+       "badges": 2,
+       "decision": 380,
+       "gameHours": 1.71
+      },
+      {
+       "badges": 3,
+       "decision": 578,
+       "gameHours": 2.55
+      },
+      {
+       "badges": 4,
+       "decision": 1205,
+       "gameHours": 4.67
+      },
+      {
+       "badges": 5,
+       "decision": 1466,
+       "gameHours": 5.89
+      },
+      {
+       "badges": 6,
+       "decision": 1546,
+       "gameHours": 6.21
+      },
+      {
+       "badges": 7,
+       "decision": 2001,
+       "gameHours": 7.86
+      },
+      {
+       "badges": 8,
+       "decision": 2983,
+       "gameHours": 10.75
+      },
+      {
+       "badges": 9,
+       "decision": 4876,
+       "gameHours": 18.74
+      },
+      {
+       "badges": 10,
+       "decision": 4972,
+       "gameHours": 18.91
+      },
+      {
+       "badges": 11,
+       "decision": 5088,
+       "gameHours": 19.23
+      },
+      {
+       "badges": 12,
+       "decision": 5186,
+       "gameHours": 19.75
+      },
+      {
+       "badges": 13,
+       "decision": 5486,
+       "gameHours": 22.24
+      },
+      {
+       "badges": 14,
+       "decision": 5537,
+       "gameHours": 22.47
+      },
+      {
+       "badges": 15,
+       "decision": 5657,
+       "gameHours": 22.77
+      },
+      {
+       "badges": 16,
+       "decision": 5700,
+       "gameHours": 22.89
+      }
+     ]
+    },
+    {
+     "game": 5,
+     "run": "fy05-13803fe",
+     "reached16": true,
+     "wallHours": 4.33,
+     "inputTokens": 9837953,
+     "badges": 16,
+     "decisions": 5259,
+     "gameHours": 21.86,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 153,
+       "gameHours": 0.68
+      },
+      {
+       "badges": 2,
+       "decision": 308,
+       "gameHours": 1.38
+      },
+      {
+       "badges": 3,
+       "decision": 894,
+       "gameHours": 4.16
+      },
+      {
+       "badges": 4,
+       "decision": 1288,
+       "gameHours": 5.61
+      },
+      {
+       "badges": 5,
+       "decision": 1577,
+       "gameHours": 6.94
+      },
+      {
+       "badges": 6,
+       "decision": 1663,
+       "gameHours": 7.33
+      },
+      {
+       "badges": 7,
+       "decision": 2199,
+       "gameHours": 9.09
+      },
+      {
+       "badges": 8,
+       "decision": 3062,
+       "gameHours": 11.76
+      },
+      {
+       "badges": 9,
+       "decision": 4495,
+       "gameHours": 17.83
+      },
+      {
+       "badges": 10,
+       "decision": 4608,
+       "gameHours": 18.08
+      },
+      {
+       "badges": 11,
+       "decision": 4689,
+       "gameHours": 18.31
+      },
+      {
+       "badges": 12,
+       "decision": 4784,
+       "gameHours": 18.83
+      },
+      {
+       "badges": 13,
+       "decision": 5025,
+       "gameHours": 21.14
+      },
+      {
+       "badges": 14,
+       "decision": 5090,
+       "gameHours": 21.39
+      },
+      {
+       "badges": 15,
+       "decision": 5198,
+       "gameHours": 21.67
+      },
+      {
+       "badges": 16,
+       "decision": 5259,
+       "gameHours": 21.86
+      }
+     ]
+    },
+    {
+     "game": 6,
+     "run": "fy06-13803fe",
+     "reached16": true,
+     "wallHours": 4.25,
+     "inputTokens": 9385019,
+     "badges": 16,
+     "decisions": 5003,
+     "gameHours": 20.19,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 147,
+       "gameHours": 0.71
+      },
+      {
+       "badges": 2,
+       "decision": 308,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 706,
+       "gameHours": 3.16
+      },
+      {
+       "badges": 4,
+       "decision": 916,
+       "gameHours": 3.98
+      },
+      {
+       "badges": 5,
+       "decision": 1494,
+       "gameHours": 7.19
+      },
+      {
+       "badges": 6,
+       "decision": 1577,
+       "gameHours": 7.52
+      },
+      {
+       "badges": 7,
+       "decision": 2092,
+       "gameHours": 9.48
+      },
+      {
+       "badges": 8,
+       "decision": 2894,
+       "gameHours": 11.89
+      },
+      {
+       "badges": 9,
+       "decision": 4261,
+       "gameHours": 17.53
+      },
+      {
+       "badges": 10,
+       "decision": 4405,
+       "gameHours": 17.76
+      },
+      {
+       "badges": 11,
+       "decision": 4484,
+       "gameHours": 17.98
+      },
+      {
+       "badges": 12,
+       "decision": 4599,
+       "gameHours": 18.55
+      },
+      {
+       "badges": 13,
+       "decision": 4783,
+       "gameHours": 19.42
+      },
+      {
+       "badges": 14,
+       "decision": 4843,
+       "gameHours": 19.66
+      },
+      {
+       "badges": 15,
+       "decision": 4943,
+       "gameHours": 19.93
+      },
+      {
+       "badges": 16,
+       "decision": 5003,
+       "gameHours": 20.19
+      }
+     ]
+    },
+    {
+     "game": 7,
+     "run": "fy07-13803fe",
+     "reached16": false,
+     "wallHours": 7.73,
+     "inputTokens": 19353446,
+     "badges": 15,
+     "decisions": 10206,
+     "gameHours": 56.6,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 147,
+       "gameHours": 0.71
+      },
+      {
+       "badges": 2,
+       "decision": 305,
+       "gameHours": 1.48
+      },
+      {
+       "badges": 3,
+       "decision": 568,
+       "gameHours": 2.6
+      },
+      {
+       "badges": 4,
+       "decision": 797,
+       "gameHours": 3.52
+      },
+      {
+       "badges": 5,
+       "decision": 1207,
+       "gameHours": 5.37
+      },
+      {
+       "badges": 6,
+       "decision": 1341,
+       "gameHours": 5.89
+      },
+      {
+       "badges": 7,
+       "decision": 1724,
+       "gameHours": 7.31
+      },
+      {
+       "badges": 8,
+       "decision": 2802,
+       "gameHours": 11.45
+      },
+      {
+       "badges": 9,
+       "decision": 4468,
+       "gameHours": 18.33
+      },
+      {
+       "badges": 10,
+       "decision": 4573,
+       "gameHours": 18.54
+      },
+      {
+       "badges": 11,
+       "decision": 4685,
+       "gameHours": 18.86
+      },
+      {
+       "badges": 12,
+       "decision": 4816,
+       "gameHours": 20.7
+      },
+      {
+       "badges": 13,
+       "decision": 4992,
+       "gameHours": 22.83
+      },
+      {
+       "badges": 14,
+       "decision": 5039,
+       "gameHours": 23.03
+      },
+      {
+       "badges": 15,
+       "decision": 5229,
+       "gameHours": 23.63
+      }
+     ],
+     "stopped": {
+      "step": [
+       15,
+       2
+      ],
+      "decisionsOnStep": 4977,
+      "place": "22번 도로"
+     }
+    },
+    {
+     "game": 8,
+     "run": "fy08-13803fe",
+     "reached16": true,
+     "wallHours": 5.88,
+     "inputTokens": 13036337,
+     "badges": 16,
+     "decisions": 6590,
+     "gameHours": 25.98,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 147,
+       "gameHours": 0.71
+      },
+      {
+       "badges": 2,
+       "decision": 308,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 706,
+       "gameHours": 3.16
+      },
+      {
+       "badges": 4,
+       "decision": 916,
+       "gameHours": 3.98
+      },
+      {
+       "badges": 5,
+       "decision": 1707,
+       "gameHours": 7.55
+      },
+      {
+       "badges": 6,
+       "decision": 1784,
+       "gameHours": 7.89
+      },
+      {
+       "badges": 7,
+       "decision": 2168,
+       "gameHours": 9.3
+      },
+      {
+       "badges": 8,
+       "decision": 4470,
+       "gameHours": 15.87
+      },
+      {
+       "badges": 9,
+       "decision": 5922,
+       "gameHours": 22.23
+      },
+      {
+       "badges": 10,
+       "decision": 6025,
+       "gameHours": 22.48
+      },
+      {
+       "badges": 11,
+       "decision": 6106,
+       "gameHours": 22.7
+      },
+      {
+       "badges": 12,
+       "decision": 6206,
+       "gameHours": 23.22
+      },
+      {
+       "badges": 13,
+       "decision": 6434,
+       "gameHours": 25.42
+      },
+      {
+       "badges": 14,
+       "decision": 6483,
+       "gameHours": 25.61
+      },
+      {
+       "badges": 15,
+       "decision": 6551,
+       "gameHours": 25.86
+      },
+      {
+       "badges": 16,
+       "decision": 6590,
+       "gameHours": 25.98
+      }
+     ]
+    },
+    {
+     "game": 9,
+     "run": "fy09-13803fe",
+     "reached16": true,
+     "wallHours": 3.58,
+     "inputTokens": 7875836,
+     "badges": 16,
+     "decisions": 4325,
+     "gameHours": 17.12,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 190,
+       "gameHours": 0.86
+      },
+      {
+       "badges": 2,
+       "decision": 387,
+       "gameHours": 1.75
+      },
+      {
+       "badges": 3,
+       "decision": 592,
+       "gameHours": 2.78
+      },
+      {
+       "badges": 4,
+       "decision": 902,
+       "gameHours": 3.84
+      },
+      {
+       "badges": 5,
+       "decision": 1206,
+       "gameHours": 5.24
+      },
+      {
+       "badges": 6,
+       "decision": 1268,
+       "gameHours": 5.52
+      },
+      {
+       "badges": 7,
+       "decision": 1731,
+       "gameHours": 6.86
+      },
+      {
+       "badges": 8,
+       "decision": 2438,
+       "gameHours": 9.15
+      },
+      {
+       "badges": 9,
+       "decision": 3556,
+       "gameHours": 14.01
+      },
+      {
+       "badges": 10,
+       "decision": 3663,
+       "gameHours": 14.26
+      },
+      {
+       "badges": 11,
+       "decision": 3772,
+       "gameHours": 14.55
+      },
+      {
+       "badges": 12,
+       "decision": 3922,
+       "gameHours": 15.25
+      },
+      {
+       "badges": 13,
+       "decision": 4107,
+       "gameHours": 16.15
+      },
+      {
+       "badges": 14,
+       "decision": 4173,
+       "gameHours": 16.42
+      },
+      {
+       "badges": 15,
+       "decision": 4255,
+       "gameHours": 16.83
+      },
+      {
+       "badges": 16,
+       "decision": 4325,
+       "gameHours": 17.12
+      }
+     ]
+    },
+    {
+     "game": 10,
+     "run": "fy10-13803fe",
+     "reached16": true,
+     "wallHours": 3.64,
+     "inputTokens": 8507682,
+     "badges": 16,
+     "decisions": 4615,
+     "gameHours": 17.9,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 174,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 379,
+       "gameHours": 1.71
+      },
+      {
+       "badges": 3,
+       "decision": 591,
+       "gameHours": 2.67
+      },
+      {
+       "badges": 4,
+       "decision": 942,
+       "gameHours": 3.84
+      },
+      {
+       "badges": 5,
+       "decision": 1301,
+       "gameHours": 5.46
+      },
+      {
+       "badges": 6,
+       "decision": 1368,
+       "gameHours": 5.77
+      },
+      {
+       "badges": 7,
+       "decision": 1816,
+       "gameHours": 7.23
+      },
+      {
+       "badges": 8,
+       "decision": 2729,
+       "gameHours": 10.04
+      },
+      {
+       "badges": 9,
+       "decision": 3926,
+       "gameHours": 15.17
+      },
+      {
+       "badges": 10,
+       "decision": 3962,
+       "gameHours": 15.3
+      },
+      {
+       "badges": 11,
+       "decision": 4041,
+       "gameHours": 15.52
+      },
+      {
+       "badges": 12,
+       "decision": 4137,
+       "gameHours": 16.02
+      },
+      {
+       "badges": 13,
+       "decision": 4302,
+       "gameHours": 16.87
+      },
+      {
+       "badges": 14,
+       "decision": 4430,
+       "gameHours": 17.36
+      },
+      {
+       "badges": 15,
+       "decision": 4556,
+       "gameHours": 17.67
+      },
+      {
+       "badges": 16,
+       "decision": 4615,
+       "gameHours": 17.9
+      }
+     ]
+    },
+    {
+     "game": 11,
+     "run": "fy11-13803fe",
+     "reached16": false,
+     "wallHours": 5.64,
+     "inputTokens": 12790716,
+     "badges": 7,
+     "decisions": 6033,
+     "gameHours": 22.12,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 175,
+       "gameHours": 0.77
+      },
+      {
+       "badges": 2,
+       "decision": 424,
+       "gameHours": 1.91
+      },
+      {
+       "badges": 3,
+       "decision": 607,
+       "gameHours": 2.64
+      },
+      {
+       "badges": 4,
+       "decision": 1344,
+       "gameHours": 4.82
+      },
+      {
+       "badges": 5,
+       "decision": 1623,
+       "gameHours": 6.1
+      },
+      {
+       "badges": 6,
+       "decision": 1708,
+       "gameHours": 6.37
+      },
+      {
+       "badges": 7,
+       "decision": 2005,
+       "gameHours": 7.43
+      }
+     ],
+     "stopped": {
+      "step": [
+       7,
+       9
+      ],
+      "decisionsOnStep": 3514,
+      "place": "42번 도로"
+     }
+    },
+    {
+     "game": 12,
+     "run": "fy12-13803fe",
+     "reached16": true,
+     "wallHours": 4.56,
+     "inputTokens": 10109351,
+     "badges": 16,
+     "decisions": 5380,
+     "gameHours": 19.83,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 153,
+       "gameHours": 0.68
+      },
+      {
+       "badges": 2,
+       "decision": 334,
+       "gameHours": 1.48
+      },
+      {
+       "badges": 3,
+       "decision": 621,
+       "gameHours": 2.83
+      },
+      {
+       "badges": 4,
+       "decision": 1322,
+       "gameHours": 4.66
+      },
+      {
+       "badges": 5,
+       "decision": 1974,
+       "gameHours": 6.97
+      },
+      {
+       "badges": 6,
+       "decision": 2079,
+       "gameHours": 7.37
+      },
+      {
+       "badges": 7,
+       "decision": 2724,
+       "gameHours": 9.53
+      },
+      {
+       "badges": 8,
+       "decision": 3520,
+       "gameHours": 11.97
+      },
+      {
+       "badges": 9,
+       "decision": 4758,
+       "gameHours": 17.49
+      },
+      {
+       "badges": 10,
+       "decision": 4786,
+       "gameHours": 17.59
+      },
+      {
+       "badges": 11,
+       "decision": 4866,
+       "gameHours": 17.82
+      },
+      {
+       "badges": 12,
+       "decision": 4987,
+       "gameHours": 18.43
+      },
+      {
+       "badges": 13,
+       "decision": 5127,
+       "gameHours": 19.12
+      },
+      {
+       "badges": 14,
+       "decision": 5206,
+       "gameHours": 19.38
+      },
+      {
+       "badges": 15,
+       "decision": 5322,
+       "gameHours": 19.61
+      },
+      {
+       "badges": 16,
+       "decision": 5380,
+       "gameHours": 19.83
+      }
+     ]
+    },
+    {
+     "game": 13,
+     "run": "fy13-13803fe",
+     "reached16": true,
+     "wallHours": 4.65,
+     "inputTokens": 9471637,
+     "badges": 16,
+     "decisions": 5515,
+     "gameHours": 21.91,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 178,
+       "gameHours": 0.76
+      },
+      {
+       "badges": 2,
+       "decision": 379,
+       "gameHours": 1.62
+      },
+      {
+       "badges": 3,
+       "decision": 597,
+       "gameHours": 2.76
+      },
+      {
+       "badges": 4,
+       "decision": 876,
+       "gameHours": 3.79
+      },
+      {
+       "badges": 5,
+       "decision": 1254,
+       "gameHours": 5.36
+      },
+      {
+       "badges": 6,
+       "decision": 1314,
+       "gameHours": 5.59
+      },
+      {
+       "badges": 7,
+       "decision": 1791,
+       "gameHours": 7.43
+      },
+      {
+       "badges": 8,
+       "decision": 2944,
+       "gameHours": 10.91
+      },
+      {
+       "badges": 9,
+       "decision": 4664,
+       "gameHours": 18.52
+      },
+      {
+       "badges": 10,
+       "decision": 4697,
+       "gameHours": 18.65
+      },
+      {
+       "badges": 11,
+       "decision": 4777,
+       "gameHours": 18.88
+      },
+      {
+       "badges": 12,
+       "decision": 4996,
+       "gameHours": 19.82
+      },
+      {
+       "badges": 13,
+       "decision": 5227,
+       "gameHours": 20.95
+      },
+      {
+       "badges": 14,
+       "decision": 5276,
+       "gameHours": 21.16
+      },
+      {
+       "badges": 15,
+       "decision": 5475,
+       "gameHours": 21.78
+      },
+      {
+       "badges": 16,
+       "decision": 5515,
+       "gameHours": 21.91
+      }
+     ]
+    },
+    {
+     "game": 14,
+     "run": "fy14-13803fe",
+     "reached16": true,
+     "wallHours": 3.66,
+     "inputTokens": 8252058,
+     "badges": 16,
+     "decisions": 4541,
+     "gameHours": 17.82,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 192,
+       "gameHours": 0.81
+      },
+      {
+       "badges": 2,
+       "decision": 381,
+       "gameHours": 1.65
+      },
+      {
+       "badges": 3,
+       "decision": 598,
+       "gameHours": 2.71
+      },
+      {
+       "badges": 4,
+       "decision": 816,
+       "gameHours": 3.49
+      },
+      {
+       "badges": 5,
+       "decision": 1206,
+       "gameHours": 5.11
+      },
+      {
+       "badges": 6,
+       "decision": 1297,
+       "gameHours": 5.41
+      },
+      {
+       "badges": 7,
+       "decision": 1641,
+       "gameHours": 6.72
+      },
+      {
+       "badges": 8,
+       "decision": 2269,
+       "gameHours": 8.75
+      },
+      {
+       "badges": 9,
+       "decision": 3711,
+       "gameHours": 14.73
+      },
+      {
+       "badges": 10,
+       "decision": 3808,
+       "gameHours": 14.93
+      },
+      {
+       "badges": 11,
+       "decision": 3902,
+       "gameHours": 15.17
+      },
+      {
+       "badges": 12,
+       "decision": 4013,
+       "gameHours": 15.77
+      },
+      {
+       "badges": 13,
+       "decision": 4230,
+       "gameHours": 16.74
+      },
+      {
+       "badges": 14,
+       "decision": 4302,
+       "gameHours": 17.02
+      },
+      {
+       "badges": 15,
+       "decision": 4470,
+       "gameHours": 17.55
+      },
+      {
+       "badges": 16,
+       "decision": 4541,
+       "gameHours": 17.82
+      }
+     ]
+    },
+    {
+     "game": 15,
+     "run": "fy15-13803fe",
+     "reached16": false,
+     "wallHours": 5.64,
+     "inputTokens": 13260683,
+     "badges": 7,
+     "decisions": 5837,
+     "gameHours": 19.85,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 190,
+       "gameHours": 0.86
+      },
+      {
+       "badges": 2,
+       "decision": 365,
+       "gameHours": 1.69
+      },
+      {
+       "badges": 3,
+       "decision": 580,
+       "gameHours": 2.66
+      },
+      {
+       "badges": 4,
+       "decision": 993,
+       "gameHours": 3.97
+      },
+      {
+       "badges": 5,
+       "decision": 1335,
+       "gameHours": 5.3
+      },
+      {
+       "badges": 6,
+       "decision": 1502,
+       "gameHours": 5.92
+      },
+      {
+       "badges": 7,
+       "decision": 2113,
+       "gameHours": 7.79
+      }
+     ],
+     "stopped": {
+      "step": [
+       7,
+       4
+      ],
+      "decisionsOnStep": 3215,
+      "place": "얼음샛길 지하 2층"
+     }
+    },
+    {
+     "game": 16,
+     "run": "fy16-13803fe",
+     "reached16": true,
+     "wallHours": 4.77,
+     "inputTokens": 10492930,
+     "badges": 16,
+     "decisions": 5409,
+     "gameHours": 24.2,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 174,
+       "gameHours": 0.75
+      },
+      {
+       "badges": 2,
+       "decision": 398,
+       "gameHours": 1.75
+      },
+      {
+       "badges": 3,
+       "decision": 658,
+       "gameHours": 2.93
+      },
+      {
+       "badges": 4,
+       "decision": 1183,
+       "gameHours": 5.05
+      },
+      {
+       "badges": 5,
+       "decision": 1631,
+       "gameHours": 8.13
+      },
+      {
+       "badges": 6,
+       "decision": 1713,
+       "gameHours": 8.42
+      },
+      {
+       "badges": 7,
+       "decision": 2088,
+       "gameHours": 9.65
+      },
+      {
+       "badges": 8,
+       "decision": 2774,
+       "gameHours": 11.82
+      },
+      {
+       "badges": 9,
+       "decision": 4465,
+       "gameHours": 18.47
+      },
+      {
+       "badges": 10,
+       "decision": 4482,
+       "gameHours": 18.53
+      },
+      {
+       "badges": 11,
+       "decision": 4507,
+       "gameHours": 18.65
+      },
+      {
+       "badges": 12,
+       "decision": 4651,
+       "gameHours": 19.34
+      },
+      {
+       "badges": 13,
+       "decision": 5187,
+       "gameHours": 23.46
+      },
+      {
+       "badges": 14,
+       "decision": 5244,
+       "gameHours": 23.68
+      },
+      {
+       "badges": 15,
+       "decision": 5353,
+       "gameHours": 23.95
+      },
+      {
+       "badges": 16,
+       "decision": 5409,
+       "gameHours": 24.2
+      }
+     ]
+    },
+    {
+     "game": 17,
+     "run": "fy17-13803fe",
+     "reached16": true,
+     "wallHours": 6.45,
+     "inputTokens": 13057512,
+     "badges": 16,
+     "decisions": 7573,
+     "gameHours": 22.7,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.74
+      },
+      {
+       "badges": 2,
+       "decision": 378,
+       "gameHours": 1.68
+      },
+      {
+       "badges": 3,
+       "decision": 573,
+       "gameHours": 2.46
+      },
+      {
+       "badges": 4,
+       "decision": 930,
+       "gameHours": 3.64
+      },
+      {
+       "badges": 5,
+       "decision": 1640,
+       "gameHours": 6.13
+      },
+      {
+       "badges": 6,
+       "decision": 1712,
+       "gameHours": 6.36
+      },
+      {
+       "badges": 7,
+       "decision": 2060,
+       "gameHours": 7.75
+      },
+      {
+       "badges": 8,
+       "decision": 4281,
+       "gameHours": 13.15
+      },
+      {
+       "badges": 9,
+       "decision": 5614,
+       "gameHours": 18.99
+      },
+      {
+       "badges": 10,
+       "decision": 5714,
+       "gameHours": 19.2
+      },
+      {
+       "badges": 11,
+       "decision": 5758,
+       "gameHours": 19.38
+      },
+      {
+       "badges": 12,
+       "decision": 7163,
+       "gameHours": 21.0
+      },
+      {
+       "badges": 13,
+       "decision": 7351,
+       "gameHours": 21.82
+      },
+      {
+       "badges": 14,
+       "decision": 7407,
+       "gameHours": 22.05
+      },
+      {
+       "badges": 15,
+       "decision": 7509,
+       "gameHours": 22.43
+      },
+      {
+       "badges": 16,
+       "decision": 7573,
+       "gameHours": 22.7
+      }
+     ]
+    },
+    {
+     "game": 18,
+     "run": "fy18-13803fe",
+     "reached16": true,
+     "wallHours": 4.12,
+     "inputTokens": 8978872,
+     "badges": 16,
+     "decisions": 4779,
+     "gameHours": 24.74,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 153,
+       "gameHours": 0.68
+      },
+      {
+       "badges": 2,
+       "decision": 308,
+       "gameHours": 1.38
+      },
+      {
+       "badges": 3,
+       "decision": 894,
+       "gameHours": 4.16
+      },
+      {
+       "badges": 4,
+       "decision": 1218,
+       "gameHours": 5.38
+      },
+      {
+       "badges": 5,
+       "decision": 1434,
+       "gameHours": 6.45
+      },
+      {
+       "badges": 6,
+       "decision": 1535,
+       "gameHours": 6.82
+      },
+      {
+       "badges": 7,
+       "decision": 1976,
+       "gameHours": 9.7
+      },
+      {
+       "badges": 8,
+       "decision": 2877,
+       "gameHours": 12.69
+      },
+      {
+       "badges": 9,
+       "decision": 4115,
+       "gameHours": 18.37
+      },
+      {
+       "badges": 10,
+       "decision": 4143,
+       "gameHours": 18.48
+      },
+      {
+       "badges": 11,
+       "decision": 4221,
+       "gameHours": 18.7
+      },
+      {
+       "badges": 12,
+       "decision": 4347,
+       "gameHours": 20.61
+      },
+      {
+       "badges": 13,
+       "decision": 4546,
+       "gameHours": 22.73
+      },
+      {
+       "badges": 14,
+       "decision": 4600,
+       "gameHours": 22.95
+      },
+      {
+       "badges": 15,
+       "decision": 4714,
+       "gameHours": 24.49
+      },
+      {
+       "badges": 16,
+       "decision": 4779,
+       "gameHours": 24.74
+      }
+     ]
+    },
+    {
+     "game": 19,
+     "run": "fy19-13803fe",
+     "reached16": true,
+     "wallHours": 4.07,
+     "inputTokens": 9223705,
+     "badges": 16,
+     "decisions": 4934,
+     "gameHours": 19.08,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 190,
+       "gameHours": 0.86
+      },
+      {
+       "badges": 2,
+       "decision": 356,
+       "gameHours": 1.63
+      },
+      {
+       "badges": 3,
+       "decision": 582,
+       "gameHours": 2.69
+      },
+      {
+       "badges": 4,
+       "decision": 866,
+       "gameHours": 3.7
+      },
+      {
+       "badges": 5,
+       "decision": 1324,
+       "gameHours": 5.38
+      },
+      {
+       "badges": 6,
+       "decision": 1464,
+       "gameHours": 5.85
+      },
+      {
+       "badges": 7,
+       "decision": 1824,
+       "gameHours": 7.34
+      },
+      {
+       "badges": 8,
+       "decision": 3038,
+       "gameHours": 10.93
+      },
+      {
+       "badges": 9,
+       "decision": 4321,
+       "gameHours": 16.6
+      },
+      {
+       "badges": 10,
+       "decision": 4359,
+       "gameHours": 16.75
+      },
+      {
+       "badges": 11,
+       "decision": 4472,
+       "gameHours": 17.04
+      },
+      {
+       "badges": 12,
+       "decision": 4564,
+       "gameHours": 17.55
+      },
+      {
+       "badges": 13,
+       "decision": 4709,
+       "gameHours": 18.29
+      },
+      {
+       "badges": 14,
+       "decision": 4793,
+       "gameHours": 18.57
+      },
+      {
+       "badges": 15,
+       "decision": 4874,
+       "gameHours": 18.85
+      },
+      {
+       "badges": 16,
+       "decision": 4934,
+       "gameHours": 19.08
+      }
+     ]
+    },
+    {
+     "game": 20,
+     "run": "fy20-13803fe",
+     "reached16": true,
+     "wallHours": 3.41,
+     "inputTokens": 8085375,
+     "badges": 16,
+     "decisions": 4432,
+     "gameHours": 18.38,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 176,
+       "gameHours": 0.76
+      },
+      {
+       "badges": 2,
+       "decision": 465,
+       "gameHours": 1.93
+      },
+      {
+       "badges": 3,
+       "decision": 668,
+       "gameHours": 2.86
+      },
+      {
+       "badges": 4,
+       "decision": 1007,
+       "gameHours": 4.01
+      },
+      {
+       "badges": 5,
+       "decision": 1296,
+       "gameHours": 6.52
+      },
+      {
+       "badges": 6,
+       "decision": 1430,
+       "gameHours": 7.05
+      },
+      {
+       "badges": 7,
+       "decision": 1907,
+       "gameHours": 8.66
+      },
+      {
+       "badges": 8,
+       "decision": 2644,
+       "gameHours": 10.99
+      },
+      {
+       "badges": 9,
+       "decision": 3809,
+       "gameHours": 15.71
+      },
+      {
+       "badges": 10,
+       "decision": 3869,
+       "gameHours": 15.92
+      },
+      {
+       "badges": 11,
+       "decision": 3893,
+       "gameHours": 16.04
+      },
+      {
+       "badges": 12,
+       "decision": 4018,
+       "gameHours": 16.68
+      },
+      {
+       "badges": 13,
+       "decision": 4218,
+       "gameHours": 17.6
+      },
+      {
+       "badges": 14,
+       "decision": 4268,
+       "gameHours": 17.81
+      },
+      {
+       "badges": 15,
+       "decision": 4337,
+       "gameHours": 18.09
+      },
+      {
+       "badges": 16,
+       "decision": 4432,
+       "gameHours": 18.38
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "B",
+   "commit": "6c233f1",
+   "games": 20,
+   "reached16": 17,
+   "gameHoursAt16": {
+    "min": 17.02,
+    "median": 19.31,
+    "max": 24.22
+   },
+   "runs": [
+    {
+     "game": 1,
+     "run": "fz01-6c233f1",
+     "reached16": true,
+     "wallHours": 4.34,
+     "inputTokens": 8296600,
+     "badges": 16,
+     "decisions": 4722,
+     "gameHours": 18.35,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.39
+      },
+      {
+       "badges": 3,
+       "decision": 545,
+       "gameHours": 2.44
+      },
+      {
+       "badges": 4,
+       "decision": 918,
+       "gameHours": 3.64
+      },
+      {
+       "badges": 5,
+       "decision": 1500,
+       "gameHours": 5.73
+      },
+      {
+       "badges": 6,
+       "decision": 1705,
+       "gameHours": 6.49
+      },
+      {
+       "badges": 7,
+       "decision": 2124,
+       "gameHours": 8.05
+      },
+      {
+       "badges": 8,
+       "decision": 2830,
+       "gameHours": 10.54
+      },
+      {
+       "badges": 9,
+       "decision": 3931,
+       "gameHours": 15.26
+      },
+      {
+       "badges": 10,
+       "decision": 3966,
+       "gameHours": 15.39
+      },
+      {
+       "badges": 11,
+       "decision": 4047,
+       "gameHours": 15.62
+      },
+      {
+       "badges": 12,
+       "decision": 4158,
+       "gameHours": 16.17
+      },
+      {
+       "badges": 13,
+       "decision": 4481,
+       "gameHours": 17.54
+      },
+      {
+       "badges": 14,
+       "decision": 4548,
+       "gameHours": 17.83
+      },
+      {
+       "badges": 15,
+       "decision": 4657,
+       "gameHours": 18.11
+      },
+      {
+       "badges": 16,
+       "decision": 4722,
+       "gameHours": 18.35
+      }
+     ]
+    },
+    {
+     "game": 2,
+     "run": "fz02-6c233f1",
+     "reached16": false,
+     "wallHours": 5.25,
+     "inputTokens": 14727611,
+     "badges": 8,
+     "decisions": 8379,
+     "gameHours": 27.58,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 314,
+       "gameHours": 1.44
+      },
+      {
+       "badges": 3,
+       "decision": 576,
+       "gameHours": 2.68
+      },
+      {
+       "badges": 4,
+       "decision": 791,
+       "gameHours": 3.5
+      },
+      {
+       "badges": 5,
+       "decision": 1187,
+       "gameHours": 4.96
+      },
+      {
+       "badges": 6,
+       "decision": 1252,
+       "gameHours": 5.2
+      },
+      {
+       "badges": 7,
+       "decision": 1644,
+       "gameHours": 6.65
+      },
+      {
+       "badges": 8,
+       "decision": 2701,
+       "gameHours": 10.1
+      }
+     ],
+     "stopped": {
+      "step": [
+       8,
+       4
+      ],
+      "decisionsOnStep": 5677,
+      "place": "무궁시티 포켓몬센터"
+     }
+    },
+    {
+     "game": 3,
+     "run": "fz03-6c233f1",
+     "reached16": true,
+     "wallHours": 4.72,
+     "inputTokens": 9004742,
+     "badges": 16,
+     "decisions": 5308,
+     "gameHours": 20.92,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 359,
+       "gameHours": 1.59
+      },
+      {
+       "badges": 3,
+       "decision": 575,
+       "gameHours": 2.66
+      },
+      {
+       "badges": 4,
+       "decision": 777,
+       "gameHours": 3.4
+      },
+      {
+       "badges": 5,
+       "decision": 1171,
+       "gameHours": 4.91
+      },
+      {
+       "badges": 6,
+       "decision": 1250,
+       "gameHours": 5.23
+      },
+      {
+       "badges": 7,
+       "decision": 1678,
+       "gameHours": 6.87
+      },
+      {
+       "badges": 8,
+       "decision": 2903,
+       "gameHours": 10.89
+      },
+      {
+       "badges": 9,
+       "decision": 4601,
+       "gameHours": 18.25
+      },
+      {
+       "badges": 10,
+       "decision": 4727,
+       "gameHours": 18.5
+      },
+      {
+       "badges": 11,
+       "decision": 4847,
+       "gameHours": 18.85
+      },
+      {
+       "badges": 12,
+       "decision": 4954,
+       "gameHours": 19.45
+      },
+      {
+       "badges": 13,
+       "decision": 5113,
+       "gameHours": 20.23
+      },
+      {
+       "badges": 14,
+       "decision": 5167,
+       "gameHours": 20.46
+      },
+      {
+       "badges": 15,
+       "decision": 5273,
+       "gameHours": 20.81
+      },
+      {
+       "badges": 16,
+       "decision": 5308,
+       "gameHours": 20.92
+      }
+     ]
+    },
+    {
+     "game": 4,
+     "run": "fz04-6c233f1",
+     "reached16": true,
+     "wallHours": 4.14,
+     "inputTokens": 8161711,
+     "badges": 16,
+     "decisions": 4316,
+     "gameHours": 17.02,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 348,
+       "gameHours": 1.63
+      },
+      {
+       "badges": 3,
+       "decision": 517,
+       "gameHours": 2.34
+      },
+      {
+       "badges": 4,
+       "decision": 744,
+       "gameHours": 3.17
+      },
+      {
+       "badges": 5,
+       "decision": 1082,
+       "gameHours": 4.41
+      },
+      {
+       "badges": 6,
+       "decision": 1135,
+       "gameHours": 4.63
+      },
+      {
+       "badges": 7,
+       "decision": 1440,
+       "gameHours": 5.75
+      },
+      {
+       "badges": 8,
+       "decision": 2238,
+       "gameHours": 8.54
+      },
+      {
+       "badges": 9,
+       "decision": 3596,
+       "gameHours": 14.1
+      },
+      {
+       "badges": 10,
+       "decision": 3637,
+       "gameHours": 14.24
+      },
+      {
+       "badges": 11,
+       "decision": 3717,
+       "gameHours": 14.47
+      },
+      {
+       "badges": 12,
+       "decision": 3816,
+       "gameHours": 15.03
+      },
+      {
+       "badges": 13,
+       "decision": 4088,
+       "gameHours": 16.23
+      },
+      {
+       "badges": 14,
+       "decision": 4154,
+       "gameHours": 16.52
+      },
+      {
+       "badges": 15,
+       "decision": 4259,
+       "gameHours": 16.77
+      },
+      {
+       "badges": 16,
+       "decision": 4316,
+       "gameHours": 17.02
+      }
+     ]
+    },
+    {
+     "game": 5,
+     "run": "fz05-6c233f1",
+     "reached16": true,
+     "wallHours": 4.09,
+     "inputTokens": 7649945,
+     "badges": 16,
+     "decisions": 4236,
+     "gameHours": 17.19,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 491,
+       "gameHours": 2.39
+      },
+      {
+       "badges": 4,
+       "decision": 738,
+       "gameHours": 3.31
+      },
+      {
+       "badges": 5,
+       "decision": 989,
+       "gameHours": 4.27
+      },
+      {
+       "badges": 6,
+       "decision": 1049,
+       "gameHours": 4.55
+      },
+      {
+       "badges": 7,
+       "decision": 1405,
+       "gameHours": 5.83
+      },
+      {
+       "badges": 8,
+       "decision": 2089,
+       "gameHours": 8.14
+      },
+      {
+       "badges": 9,
+       "decision": 3413,
+       "gameHours": 13.95
+      },
+      {
+       "badges": 10,
+       "decision": 3449,
+       "gameHours": 14.09
+      },
+      {
+       "badges": 11,
+       "decision": 3528,
+       "gameHours": 14.32
+      },
+      {
+       "badges": 12,
+       "decision": 3652,
+       "gameHours": 14.96
+      },
+      {
+       "badges": 13,
+       "decision": 3985,
+       "gameHours": 16.37
+      },
+      {
+       "badges": 14,
+       "decision": 4074,
+       "gameHours": 16.68
+      },
+      {
+       "badges": 15,
+       "decision": 4182,
+       "gameHours": 16.97
+      },
+      {
+       "badges": 16,
+       "decision": 4236,
+       "gameHours": 17.19
+      }
+     ]
+    },
+    {
+     "game": 6,
+     "run": "fz06-6c233f1",
+     "reached16": true,
+     "wallHours": 4.58,
+     "inputTokens": 8748730,
+     "badges": 16,
+     "decisions": 4815,
+     "gameHours": 18.83,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 489,
+       "gameHours": 2.39
+      },
+      {
+       "badges": 4,
+       "decision": 857,
+       "gameHours": 3.58
+      },
+      {
+       "badges": 5,
+       "decision": 1281,
+       "gameHours": 5.18
+      },
+      {
+       "badges": 6,
+       "decision": 1341,
+       "gameHours": 5.46
+      },
+      {
+       "badges": 7,
+       "decision": 1759,
+       "gameHours": 7.06
+      },
+      {
+       "badges": 8,
+       "decision": 2849,
+       "gameHours": 10.74
+      },
+      {
+       "badges": 9,
+       "decision": 4063,
+       "gameHours": 15.95
+      },
+      {
+       "badges": 10,
+       "decision": 4086,
+       "gameHours": 16.03
+      },
+      {
+       "badges": 11,
+       "decision": 4165,
+       "gameHours": 16.25
+      },
+      {
+       "badges": 12,
+       "decision": 4329,
+       "gameHours": 16.95
+      },
+      {
+       "badges": 13,
+       "decision": 4552,
+       "gameHours": 17.99
+      },
+      {
+       "badges": 14,
+       "decision": 4612,
+       "gameHours": 18.22
+      },
+      {
+       "badges": 15,
+       "decision": 4729,
+       "gameHours": 18.53
+      },
+      {
+       "badges": 16,
+       "decision": 4815,
+       "gameHours": 18.83
+      }
+     ]
+    },
+    {
+     "game": 7,
+     "run": "fz07-6c233f1",
+     "reached16": true,
+     "wallHours": 4.82,
+     "inputTokens": 10240826,
+     "badges": 16,
+     "decisions": 5652,
+     "gameHours": 21.64,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 496,
+       "gameHours": 2.38
+      },
+      {
+       "badges": 4,
+       "decision": 1027,
+       "gameHours": 4.23
+      },
+      {
+       "badges": 5,
+       "decision": 1500,
+       "gameHours": 5.8
+      },
+      {
+       "badges": 6,
+       "decision": 1557,
+       "gameHours": 6.01
+      },
+      {
+       "badges": 7,
+       "decision": 1947,
+       "gameHours": 7.55
+      },
+      {
+       "badges": 8,
+       "decision": 3190,
+       "gameHours": 11.61
+      },
+      {
+       "badges": 9,
+       "decision": 4829,
+       "gameHours": 18.71
+      },
+      {
+       "badges": 10,
+       "decision": 4867,
+       "gameHours": 18.82
+      },
+      {
+       "badges": 11,
+       "decision": 4950,
+       "gameHours": 19.06
+      },
+      {
+       "badges": 12,
+       "decision": 5120,
+       "gameHours": 19.84
+      },
+      {
+       "badges": 13,
+       "decision": 5391,
+       "gameHours": 20.89
+      },
+      {
+       "badges": 14,
+       "decision": 5446,
+       "gameHours": 21.12
+      },
+      {
+       "badges": 15,
+       "decision": 5595,
+       "gameHours": 21.4
+      },
+      {
+       "badges": 16,
+       "decision": 5652,
+       "gameHours": 21.64
+      }
+     ]
+    },
+    {
+     "game": 8,
+     "run": "fz08-6c233f1",
+     "reached16": true,
+     "wallHours": 4.45,
+     "inputTokens": 8606515,
+     "badges": 16,
+     "decisions": 4748,
+     "gameHours": 18.68,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 491,
+       "gameHours": 2.34
+      },
+      {
+       "badges": 4,
+       "decision": 692,
+       "gameHours": 3.1
+      },
+      {
+       "badges": 5,
+       "decision": 1080,
+       "gameHours": 4.76
+      },
+      {
+       "badges": 6,
+       "decision": 1214,
+       "gameHours": 5.33
+      },
+      {
+       "badges": 7,
+       "decision": 1558,
+       "gameHours": 6.65
+      },
+      {
+       "badges": 8,
+       "decision": 2475,
+       "gameHours": 9.59
+      },
+      {
+       "badges": 9,
+       "decision": 3937,
+       "gameHours": 15.64
+      },
+      {
+       "badges": 10,
+       "decision": 4049,
+       "gameHours": 15.88
+      },
+      {
+       "badges": 11,
+       "decision": 4133,
+       "gameHours": 16.12
+      },
+      {
+       "badges": 12,
+       "decision": 4264,
+       "gameHours": 16.74
+      },
+      {
+       "badges": 13,
+       "decision": 4500,
+       "gameHours": 17.83
+      },
+      {
+       "badges": 14,
+       "decision": 4564,
+       "gameHours": 18.07
+      },
+      {
+       "badges": 15,
+       "decision": 4678,
+       "gameHours": 18.37
+      },
+      {
+       "badges": 16,
+       "decision": 4748,
+       "gameHours": 18.68
+      }
+     ]
+    },
+    {
+     "game": 9,
+     "run": "fz09-6c233f1",
+     "reached16": true,
+     "wallHours": 4.87,
+     "inputTokens": 10645012,
+     "badges": 16,
+     "decisions": 5741,
+     "gameHours": 21.84,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 484,
+       "gameHours": 2.38
+      },
+      {
+       "badges": 4,
+       "decision": 739,
+       "gameHours": 3.26
+      },
+      {
+       "badges": 5,
+       "decision": 990,
+       "gameHours": 4.3
+      },
+      {
+       "badges": 6,
+       "decision": 1098,
+       "gameHours": 4.63
+      },
+      {
+       "badges": 7,
+       "decision": 1734,
+       "gameHours": 6.66
+      },
+      {
+       "badges": 8,
+       "decision": 3025,
+       "gameHours": 10.61
+      },
+      {
+       "badges": 9,
+       "decision": 4908,
+       "gameHours": 18.61
+      },
+      {
+       "badges": 10,
+       "decision": 4945,
+       "gameHours": 18.74
+      },
+      {
+       "badges": 11,
+       "decision": 5026,
+       "gameHours": 18.96
+      },
+      {
+       "badges": 12,
+       "decision": 5159,
+       "gameHours": 19.63
+      },
+      {
+       "badges": 13,
+       "decision": 5455,
+       "gameHours": 20.94
+      },
+      {
+       "badges": 14,
+       "decision": 5523,
+       "gameHours": 21.19
+      },
+      {
+       "badges": 15,
+       "decision": 5668,
+       "gameHours": 21.59
+      },
+      {
+       "badges": 16,
+       "decision": 5741,
+       "gameHours": 21.84
+      }
+     ]
+    },
+    {
+     "game": 10,
+     "run": "fz10-6c233f1",
+     "reached16": true,
+     "wallHours": 4.8,
+     "inputTokens": 9877100,
+     "badges": 16,
+     "decisions": 5430,
+     "gameHours": 21.8,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 513,
+       "gameHours": 2.46
+      },
+      {
+       "badges": 4,
+       "decision": 1053,
+       "gameHours": 4.26
+      },
+      {
+       "badges": 5,
+       "decision": 1329,
+       "gameHours": 6.5
+      },
+      {
+       "badges": 6,
+       "decision": 1388,
+       "gameHours": 6.76
+      },
+      {
+       "badges": 7,
+       "decision": 1848,
+       "gameHours": 8.49
+      },
+      {
+       "badges": 8,
+       "decision": 2987,
+       "gameHours": 12.29
+      },
+      {
+       "badges": 9,
+       "decision": 4579,
+       "gameHours": 18.78
+      },
+      {
+       "badges": 10,
+       "decision": 4729,
+       "gameHours": 19.13
+      },
+      {
+       "badges": 11,
+       "decision": 4814,
+       "gameHours": 19.35
+      },
+      {
+       "badges": 12,
+       "decision": 4933,
+       "gameHours": 19.93
+      },
+      {
+       "badges": 13,
+       "decision": 5174,
+       "gameHours": 20.97
+      },
+      {
+       "badges": 14,
+       "decision": 5250,
+       "gameHours": 21.26
+      },
+      {
+       "badges": 15,
+       "decision": 5376,
+       "gameHours": 21.59
+      },
+      {
+       "badges": 16,
+       "decision": 5430,
+       "gameHours": 21.8
+      }
+     ]
+    },
+    {
+     "game": 11,
+     "run": "fz11-6c233f1",
+     "reached16": true,
+     "wallHours": 4.78,
+     "inputTokens": 10417993,
+     "badges": 16,
+     "decisions": 5454,
+     "gameHours": 21.04,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.75
+      },
+      {
+       "badges": 2,
+       "decision": 352,
+       "gameHours": 1.54
+      },
+      {
+       "badges": 3,
+       "decision": 479,
+       "gameHours": 2.19
+      },
+      {
+       "badges": 4,
+       "decision": 1012,
+       "gameHours": 3.53
+      },
+      {
+       "badges": 5,
+       "decision": 1199,
+       "gameHours": 4.19
+      },
+      {
+       "badges": 6,
+       "decision": 1284,
+       "gameHours": 4.53
+      },
+      {
+       "badges": 7,
+       "decision": 1662,
+       "gameHours": 6.09
+      },
+      {
+       "badges": 8,
+       "decision": 2767,
+       "gameHours": 10.08
+      },
+      {
+       "badges": 9,
+       "decision": 4654,
+       "gameHours": 18.05
+      },
+      {
+       "badges": 10,
+       "decision": 4718,
+       "gameHours": 18.23
+      },
+      {
+       "badges": 11,
+       "decision": 4796,
+       "gameHours": 18.47
+      },
+      {
+       "badges": 12,
+       "decision": 4933,
+       "gameHours": 19.17
+      },
+      {
+       "badges": 13,
+       "decision": 5220,
+       "gameHours": 20.33
+      },
+      {
+       "badges": 14,
+       "decision": 5266,
+       "gameHours": 20.52
+      },
+      {
+       "badges": 15,
+       "decision": 5396,
+       "gameHours": 20.8
+      },
+      {
+       "badges": 16,
+       "decision": 5454,
+       "gameHours": 21.04
+      }
+     ]
+    },
+    {
+     "game": 12,
+     "run": "fz12-6c233f1",
+     "reached16": true,
+     "wallHours": 4.52,
+     "inputTokens": 8814306,
+     "badges": 16,
+     "decisions": 4840,
+     "gameHours": 19.23,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 484,
+       "gameHours": 2.38
+      },
+      {
+       "badges": 4,
+       "decision": 692,
+       "gameHours": 3.15
+      },
+      {
+       "badges": 5,
+       "decision": 932,
+       "gameHours": 4.05
+      },
+      {
+       "badges": 6,
+       "decision": 1018,
+       "gameHours": 4.41
+      },
+      {
+       "badges": 7,
+       "decision": 1413,
+       "gameHours": 5.95
+      },
+      {
+       "badges": 8,
+       "decision": 2594,
+       "gameHours": 10.3
+      },
+      {
+       "badges": 9,
+       "decision": 3879,
+       "gameHours": 15.87
+      },
+      {
+       "badges": 10,
+       "decision": 3918,
+       "gameHours": 16.01
+      },
+      {
+       "badges": 11,
+       "decision": 4012,
+       "gameHours": 16.27
+      },
+      {
+       "badges": 12,
+       "decision": 4113,
+       "gameHours": 16.8
+      },
+      {
+       "badges": 13,
+       "decision": 4626,
+       "gameHours": 18.54
+      },
+      {
+       "badges": 14,
+       "decision": 4682,
+       "gameHours": 18.78
+      },
+      {
+       "badges": 15,
+       "decision": 4786,
+       "gameHours": 19.04
+      },
+      {
+       "badges": 16,
+       "decision": 4840,
+       "gameHours": 19.23
+      }
+     ]
+    },
+    {
+     "game": 13,
+     "run": "fz13-6c233f1",
+     "reached16": true,
+     "wallHours": 4.52,
+     "inputTokens": 9391196,
+     "badges": 16,
+     "decisions": 4855,
+     "gameHours": 18.37,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 475,
+       "gameHours": 2.24
+      },
+      {
+       "badges": 4,
+       "decision": 812,
+       "gameHours": 3.28
+      },
+      {
+       "badges": 5,
+       "decision": 1307,
+       "gameHours": 5.08
+      },
+      {
+       "badges": 6,
+       "decision": 1395,
+       "gameHours": 5.44
+      },
+      {
+       "badges": 7,
+       "decision": 1713,
+       "gameHours": 6.66
+      },
+      {
+       "badges": 8,
+       "decision": 2555,
+       "gameHours": 9.6
+      },
+      {
+       "badges": 9,
+       "decision": 3729,
+       "gameHours": 14.56
+      },
+      {
+       "badges": 10,
+       "decision": 3853,
+       "gameHours": 14.86
+      },
+      {
+       "badges": 11,
+       "decision": 3960,
+       "gameHours": 15.16
+      },
+      {
+       "badges": 12,
+       "decision": 4063,
+       "gameHours": 15.75
+      },
+      {
+       "badges": 13,
+       "decision": 4603,
+       "gameHours": 17.6
+      },
+      {
+       "badges": 14,
+       "decision": 4669,
+       "gameHours": 17.87
+      },
+      {
+       "badges": 15,
+       "decision": 4801,
+       "gameHours": 18.14
+      },
+      {
+       "badges": 16,
+       "decision": 4855,
+       "gameHours": 18.37
+      }
+     ]
+    },
+    {
+     "game": 14,
+     "run": "fz14-6c233f1",
+     "reached16": false,
+     "wallHours": 5.25,
+     "inputTokens": 18844518,
+     "badges": 7,
+     "decisions": 8642,
+     "gameHours": 25.56,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 330,
+       "gameHours": 1.54
+      },
+      {
+       "badges": 3,
+       "decision": 514,
+       "gameHours": 2.4
+      },
+      {
+       "badges": 4,
+       "decision": 780,
+       "gameHours": 3.39
+      },
+      {
+       "badges": 5,
+       "decision": 1107,
+       "gameHours": 4.43
+      },
+      {
+       "badges": 6,
+       "decision": 1191,
+       "gameHours": 4.74
+      },
+      {
+       "badges": 7,
+       "decision": 1598,
+       "gameHours": 6.34
+      }
+     ],
+     "stopped": {
+      "step": [
+       7,
+       9
+      ],
+      "decisionsOnStep": 6450,
+      "place": "검은먹시티"
+     }
+    },
+    {
+     "game": 15,
+     "run": "fz15-6c233f1",
+     "reached16": true,
+     "wallHours": 4.51,
+     "inputTokens": 8790453,
+     "badges": 16,
+     "decisions": 4893,
+     "gameHours": 19.31,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 491,
+       "gameHours": 2.34
+      },
+      {
+       "badges": 4,
+       "decision": 648,
+       "gameHours": 2.96
+      },
+      {
+       "badges": 5,
+       "decision": 1192,
+       "gameHours": 4.92
+      },
+      {
+       "badges": 6,
+       "decision": 1407,
+       "gameHours": 5.69
+      },
+      {
+       "badges": 7,
+       "decision": 1925,
+       "gameHours": 7.46
+      },
+      {
+       "badges": 8,
+       "decision": 2810,
+       "gameHours": 10.48
+      },
+      {
+       "badges": 9,
+       "decision": 4254,
+       "gameHours": 16.75
+      },
+      {
+       "badges": 10,
+       "decision": 4289,
+       "gameHours": 16.85
+      },
+      {
+       "badges": 11,
+       "decision": 4367,
+       "gameHours": 17.07
+      },
+      {
+       "badges": 12,
+       "decision": 4490,
+       "gameHours": 17.69
+      },
+      {
+       "badges": 13,
+       "decision": 4607,
+       "gameHours": 18.4
+      },
+      {
+       "badges": 14,
+       "decision": 4687,
+       "gameHours": 18.7
+      },
+      {
+       "badges": 15,
+       "decision": 4829,
+       "gameHours": 19.08
+      },
+      {
+       "badges": 16,
+       "decision": 4893,
+       "gameHours": 19.31
+      }
+     ]
+    },
+    {
+     "game": 16,
+     "run": "fz16-6c233f1",
+     "reached16": true,
+     "wallHours": 5.08,
+     "inputTokens": 13359829,
+     "badges": 16,
+     "decisions": 6687,
+     "gameHours": 24.22,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 347,
+       "gameHours": 1.55
+      },
+      {
+       "badges": 3,
+       "decision": 580,
+       "gameHours": 2.55
+      },
+      {
+       "badges": 4,
+       "decision": 892,
+       "gameHours": 3.56
+      },
+      {
+       "badges": 5,
+       "decision": 1234,
+       "gameHours": 4.8
+      },
+      {
+       "badges": 6,
+       "decision": 1304,
+       "gameHours": 5.11
+      },
+      {
+       "badges": 7,
+       "decision": 1659,
+       "gameHours": 6.43
+      },
+      {
+       "badges": 8,
+       "decision": 4568,
+       "gameHours": 15.36
+      },
+      {
+       "badges": 9,
+       "decision": 5928,
+       "gameHours": 21.26
+      },
+      {
+       "badges": 10,
+       "decision": 6047,
+       "gameHours": 21.51
+      },
+      {
+       "badges": 11,
+       "decision": 6128,
+       "gameHours": 21.75
+      },
+      {
+       "badges": 12,
+       "decision": 6248,
+       "gameHours": 22.36
+      },
+      {
+       "badges": 13,
+       "decision": 6513,
+       "gameHours": 23.5
+      },
+      {
+       "badges": 14,
+       "decision": 6558,
+       "gameHours": 23.69
+      },
+      {
+       "badges": 15,
+       "decision": 6623,
+       "gameHours": 23.96
+      },
+      {
+       "badges": 16,
+       "decision": 6687,
+       "gameHours": 24.22
+      }
+     ]
+    },
+    {
+     "game": 17,
+     "run": "fz17-6c233f1",
+     "reached16": true,
+     "wallHours": 4.59,
+     "inputTokens": 9121833,
+     "badges": 16,
+     "decisions": 5125,
+     "gameHours": 18.81,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 475,
+       "gameHours": 2.24
+      },
+      {
+       "badges": 4,
+       "decision": 1195,
+       "gameHours": 4.22
+      },
+      {
+       "badges": 5,
+       "decision": 1536,
+       "gameHours": 5.46
+      },
+      {
+       "badges": 6,
+       "decision": 1612,
+       "gameHours": 5.78
+      },
+      {
+       "badges": 7,
+       "decision": 2032,
+       "gameHours": 7.22
+      },
+      {
+       "badges": 8,
+       "decision": 2844,
+       "gameHours": 9.83
+      },
+      {
+       "badges": 9,
+       "decision": 4313,
+       "gameHours": 15.98
+      },
+      {
+       "badges": 10,
+       "decision": 4470,
+       "gameHours": 16.26
+      },
+      {
+       "badges": 11,
+       "decision": 4577,
+       "gameHours": 16.56
+      },
+      {
+       "badges": 12,
+       "decision": 4664,
+       "gameHours": 17.06
+      },
+      {
+       "badges": 13,
+       "decision": 4873,
+       "gameHours": 18.0
+      },
+      {
+       "badges": 14,
+       "decision": 4936,
+       "gameHours": 18.25
+      },
+      {
+       "badges": 15,
+       "decision": 5076,
+       "gameHours": 18.62
+      },
+      {
+       "badges": 16,
+       "decision": 5125,
+       "gameHours": 18.81
+      }
+     ]
+    },
+    {
+     "game": 18,
+     "run": "fz18-6c233f1",
+     "reached16": true,
+     "wallHours": 4.55,
+     "inputTokens": 9104305,
+     "badges": 16,
+     "decisions": 4822,
+     "gameHours": 19.36,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 327,
+       "gameHours": 1.5
+      },
+      {
+       "badges": 3,
+       "decision": 566,
+       "gameHours": 2.48
+      },
+      {
+       "badges": 4,
+       "decision": 1194,
+       "gameHours": 4.55
+      },
+      {
+       "badges": 5,
+       "decision": 1385,
+       "gameHours": 5.28
+      },
+      {
+       "badges": 6,
+       "decision": 1447,
+       "gameHours": 5.56
+      },
+      {
+       "badges": 7,
+       "decision": 1884,
+       "gameHours": 8.21
+      },
+      {
+       "badges": 8,
+       "decision": 2491,
+       "gameHours": 10.15
+      },
+      {
+       "badges": 9,
+       "decision": 3863,
+       "gameHours": 16.12
+      },
+      {
+       "badges": 10,
+       "decision": 3975,
+       "gameHours": 16.36
+      },
+      {
+       "badges": 11,
+       "decision": 4055,
+       "gameHours": 16.6
+      },
+      {
+       "badges": 12,
+       "decision": 4169,
+       "gameHours": 17.1
+      },
+      {
+       "badges": 13,
+       "decision": 4325,
+       "gameHours": 17.95
+      },
+      {
+       "badges": 14,
+       "decision": 4371,
+       "gameHours": 18.14
+      },
+      {
+       "badges": 15,
+       "decision": 4754,
+       "gameHours": 19.1
+      },
+      {
+       "badges": 16,
+       "decision": 4822,
+       "gameHours": 19.36
+      }
+     ]
+    },
+    {
+     "game": 19,
+     "run": "fz19-6c233f1",
+     "reached16": true,
+     "wallHours": 4.96,
+     "inputTokens": 11401280,
+     "badges": 16,
+     "decisions": 6134,
+     "gameHours": 23.33,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 513,
+       "gameHours": 2.46
+      },
+      {
+       "badges": 4,
+       "decision": 776,
+       "gameHours": 3.4
+      },
+      {
+       "badges": 5,
+       "decision": 1181,
+       "gameHours": 4.8
+      },
+      {
+       "badges": 6,
+       "decision": 1308,
+       "gameHours": 5.28
+      },
+      {
+       "badges": 7,
+       "decision": 1773,
+       "gameHours": 7.12
+      },
+      {
+       "badges": 8,
+       "decision": 3177,
+       "gameHours": 11.74
+      },
+      {
+       "badges": 9,
+       "decision": 5243,
+       "gameHours": 20.1
+      },
+      {
+       "badges": 10,
+       "decision": 5353,
+       "gameHours": 20.28
+      },
+      {
+       "badges": 11,
+       "decision": 5430,
+       "gameHours": 20.5
+      },
+      {
+       "badges": 12,
+       "decision": 5609,
+       "gameHours": 21.32
+      },
+      {
+       "badges": 13,
+       "decision": 5841,
+       "gameHours": 22.31
+      },
+      {
+       "badges": 14,
+       "decision": 5941,
+       "gameHours": 22.65
+      },
+      {
+       "badges": 15,
+       "decision": 6007,
+       "gameHours": 22.86
+      },
+      {
+       "badges": 16,
+       "decision": 6134,
+       "gameHours": 23.33
+      }
+     ]
+    },
+    {
+     "game": 20,
+     "run": "fz20-6c233f1",
+     "reached16": false,
+     "wallHours": 5.25,
+     "inputTokens": 17436738,
+     "badges": 11,
+     "decisions": 9171,
+     "gameHours": 24.61,
+     "timeline": [
+      {
+       "badges": 1,
+       "decision": 169,
+       "gameHours": 0.79
+      },
+      {
+       "badges": 2,
+       "decision": 292,
+       "gameHours": 1.43
+      },
+      {
+       "badges": 3,
+       "decision": 561,
+       "gameHours": 2.8
+      },
+      {
+       "badges": 4,
+       "decision": 816,
+       "gameHours": 3.64
+      },
+      {
+       "badges": 5,
+       "decision": 1387,
+       "gameHours": 5.68
+      },
+      {
+       "badges": 6,
+       "decision": 1470,
+       "gameHours": 6.06
+      },
+      {
+       "badges": 7,
+       "decision": 1820,
+       "gameHours": 7.41
+      },
+      {
+       "badges": 8,
+       "decision": 2738,
+       "gameHours": 10.94
+      },
+      {
+       "badges": 9,
+       "decision": 4236,
+       "gameHours": 17.33
+      },
+      {
+       "badges": 10,
+       "decision": 4340,
+       "gameHours": 17.56
+      },
+      {
+       "badges": 11,
+       "decision": 4419,
+       "gameHours": 17.78
+      }
+     ],
+     "stopped": {
+      "step": [
+       11,
+       2
+      ],
+      "decisionsOnStep": 4681,
+      "place": "16번 도로 관문"
+     }
+    }
+   ]
+  }
+ ],
+ "recorded": {
+  "commit": "6c233f1",
+  "games": [
+   {
+    "run": "rec01-6c233f1",
+    "decisions": 6255,
+    "gameHours": 25.37,
+    "reached16": true,
+    "at16": {
+     "badges": 16,
+     "decision": 4823,
+     "gameHours": 18.23
+    },
+    "red": true,
+    "hoOh": true,
+    "timeline": [
+     {
+      "badges": 1,
+      "decision": 161,
+      "gameHours": 0.74
+     },
+     {
+      "badges": 2,
+      "decision": 353,
+      "gameHours": 1.66
+     },
+     {
+      "badges": 3,
+      "decision": 570,
+      "gameHours": 2.69
+     },
+     {
+      "badges": 4,
+      "decision": 1275,
+      "gameHours": 4.88
+     },
+     {
+      "badges": 5,
+      "decision": 1699,
+      "gameHours": 6.55
+     },
+     {
+      "badges": 6,
+      "decision": 1752,
+      "gameHours": 6.78
+     },
+     {
+      "badges": 7,
+      "decision": 2036,
+      "gameHours": 7.95
+     },
+     {
+      "badges": 8,
+      "decision": 2712,
+      "gameHours": 10.23
+     },
+     {
+      "badges": 9,
+      "decision": 4198,
+      "gameHours": 15.79
+     },
+     {
+      "badges": 10,
+      "decision": 4246,
+      "gameHours": 15.94
+     },
+     {
+      "badges": 11,
+      "decision": 4326,
+      "gameHours": 16.16
+     },
+     {
+      "badges": 12,
+      "decision": 4433,
+      "gameHours": 16.68
+     },
+     {
+      "badges": 13,
+      "decision": 4569,
+      "gameHours": 17.43
+     },
+     {
+      "badges": 14,
+      "decision": 4654,
+      "gameHours": 17.7
+     },
+     {
+      "badges": 15,
+      "decision": 4760,
+      "gameHours": 17.97
+     },
+     {
+      "badges": 16,
+      "decision": 4823,
+      "gameHours": 18.23
+     }
+    ]
+   },
+   {
+    "run": "rec02-6c233f1",
+    "decisions": 6116,
+    "gameHours": 23.74,
+    "reached16": true,
+    "at16": {
+     "badges": 16,
+     "decision": 5917,
+     "gameHours": 22.85
+    },
+    "red": true,
+    "hoOh": true,
+    "timeline": [
+     {
+      "badges": 1,
+      "decision": 156,
+      "gameHours": 0.72
+     },
+     {
+      "badges": 2,
+      "decision": 326,
+      "gameHours": 1.48
+     },
+     {
+      "badges": 3,
+      "decision": 593,
+      "gameHours": 2.44
+     },
+     {
+      "badges": 4,
+      "decision": 1046,
+      "gameHours": 3.95
+     },
+     {
+      "badges": 5,
+      "decision": 1697,
+      "gameHours": 6.47
+     },
+     {
+      "badges": 6,
+      "decision": 1771,
+      "gameHours": 6.74
+     },
+     {
+      "badges": 7,
+      "decision": 2198,
+      "gameHours": 8.38
+     },
+     {
+      "badges": 8,
+      "decision": 3091,
+      "gameHours": 11.49
+     },
+     {
+      "badges": 9,
+      "decision": 5171,
+      "gameHours": 20.0
+     },
+     {
+      "badges": 10,
+      "decision": 5274,
+      "gameHours": 20.2
+     },
+     {
+      "badges": 11,
+      "decision": 5362,
+      "gameHours": 20.46
+     },
+     {
+      "badges": 12,
+      "decision": 5461,
+      "gameHours": 21.01
+     },
+     {
+      "badges": 13,
+      "decision": 5667,
+      "gameHours": 21.94
+     },
+     {
+      "badges": 14,
+      "decision": 5712,
+      "gameHours": 22.12
+     },
+     {
+      "badges": 15,
+      "decision": 5840,
+      "gameHours": 22.63
+     },
+     {
+      "badges": 16,
+      "decision": 5917,
+      "gameHours": 22.85
+     }
+    ]
+   },
+   {
+    "run": "rec03-6c233f1",
+    "decisions": 4887,
+    "gameHours": 19.93,
+    "reached16": true,
+    "at16": {
+     "badges": 16,
+     "decision": 4009,
+     "gameHours": 16.12
+    },
+    "red": true,
+    "hoOh": true,
+    "timeline": [
+     {
+      "badges": 1,
+      "decision": 148,
+      "gameHours": 0.67
+     },
+     {
+      "badges": 2,
+      "decision": 369,
+      "gameHours": 1.66
+     },
+     {
+      "badges": 3,
+      "decision": 597,
+      "gameHours": 2.59
+     },
+     {
+      "badges": 4,
+      "decision": 951,
+      "gameHours": 3.79
+     },
+     {
+      "badges": 5,
+      "decision": 1261,
+      "gameHours": 5.18
+     },
+     {
+      "badges": 6,
+      "decision": 1337,
+      "gameHours": 5.47
+     },
+     {
+      "badges": 7,
+      "decision": 1694,
+      "gameHours": 6.85
+     },
+     {
+      "badges": 8,
+      "decision": 2251,
+      "gameHours": 8.78
+     },
+     {
+      "badges": 9,
+      "decision": 3428,
+      "gameHours": 13.74
+     },
+     {
+      "badges": 10,
+      "decision": 3456,
+      "gameHours": 13.84
+     },
+     {
+      "badges": 11,
+      "decision": 3547,
+      "gameHours": 14.1
+     },
+     {
+      "badges": 12,
+      "decision": 3637,
+      "gameHours": 14.59
+     },
+     {
+      "badges": 13,
+      "decision": 3746,
+      "gameHours": 15.24
+     },
+     {
+      "badges": 14,
+      "decision": 3820,
+      "gameHours": 15.49
+     },
+     {
+      "badges": 15,
+      "decision": 3937,
+      "gameHours": 15.8
+     },
+     {
+      "badges": 16,
+      "decision": 4009,
+      "gameHours": 16.12
+     }
+    ]
+   }
+  ],
+  "shown": "rec03-6c233f1"
+ },
+ "host": {
+  "gpu": "RTX PRO 6000",
+  "hours": 39.84,
+  "usd": 164.13,
+  "usdPerHour": 4.1197
+ }
+}
