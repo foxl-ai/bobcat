@@ -15,6 +15,7 @@
   <a href="https://huggingface.co/sanghwa-na/bobcat-1.1"><img alt="Hugging Face model: bobcat-1.1" src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-bobcat--1.1-ffc107" /></a>
   <a href="https://huggingface.co/sanghwa-na/bobcat-1.1-nvfp4"><img alt="Hugging Face model: bobcat-1.1-nvfp4" src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-bobcat--1.1--nvfp4-ffc107" /></a>
   <a href="https://huggingface.co/sanghwa-na/bobcat-flash-1.1"><img alt="Hugging Face model: bobcat-flash-1.1" src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-bobcat--flash--1.1-ffc107" /></a>
+  <a href="https://huggingface.co/sanghwa-na/bobcat-flash-1.2"><img alt="Hugging Face model: bobcat-flash-1.2" src="https://img.shields.io/badge/%F0%9F%A4%97%20Model-bobcat--flash--1.2-ffc107" /></a>
   <a href="https://huggingface.co/spaces/sanghwa-na/bobcat"><img alt="Hugging Face Space: bobcat" src="https://img.shields.io/badge/%F0%9F%A4%97%20Space-bobcat-ffc107" /></a>
 </p>
 
@@ -48,6 +49,11 @@ official `typesafe-sdk` works against a Bobcat server by changing its base URL.
 |---|---|---|---:|---:|---:|---:|---:|
 | **Bobcat 1.1** | [bobcat-1.1](https://huggingface.co/sanghwa-na/bobcat-1.1) (BF16), [bobcat-1.1-nvfp4](https://huggingface.co/sanghwa-na/bobcat-1.1-nvfp4) | Qwen3.8-27B | **94.27%** | 87.86% | 92.1% (served NVFP4: 91.2%) | 0.52-0.58 s (NVFP4) | 42.8 ms (NVFP4) |
 | **Bobcat Flash 1.1** | [bobcat-flash-1.1](https://huggingface.co/sanghwa-na/bobcat-flash-1.1) (BF16) | Gemma 4 26B-A4B | 92.21% | not run | 91.2% (served FP8) | **0.283 s** (FP8) | **24.8 ms** (FP8) |
+| **Bobcat Flash 1.2** | [bobcat-flash-1.2](https://huggingface.co/sanghwa-na/bobcat-flash-1.2) (BF16), [bobcat-flash-1.2-fp8](https://huggingface.co/sanghwa-na/bobcat-flash-1.2-fp8) | Gemma 4 26B-A4B | 93.92%* | not run | 90.6% (served FP8) | 0.27 s (FP8) | 25.2 ms (FP8) |
+
+\* Bobcat Flash 1.2 was scored on a newer sealed final (1,609 decisions, the same four tasks,
+opened once), where Bobcat Flash 1.1 scores 93.12% and Bobcat 1.1 94.56%. It reads states of up
+to 98,368 tokens; see [its card](https://huggingface.co/sanghwa-na/bobcat-flash-1.2).
 
 Measured on one RTX PRO 6000 Blackwell 96 GB with vLLM 0.30.0: times per case are
 server-side over localhost HTTP (0.56 s on the same architecture and serving setup from a
@@ -120,7 +126,9 @@ print(result.nouls["billing"].noul, result.choices["route"].choice)
   (closed JSON replies, no generated tokens) comes from `bobcat.api_server`, which runs vLLM
   in-process.
 - Bobcat Flash 1.1 has its own server settings and the routing recipe in
-  [its card](https://huggingface.co/sanghwa-na/bobcat-flash-1.1).
+  [its card](https://huggingface.co/sanghwa-na/bobcat-flash-1.1); Bobcat Flash 1.2 in
+  [its card](https://huggingface.co/sanghwa-na/bobcat-flash-1.2) (`--temperature` takes one value
+  or one per question type, `choice=,noul=,score=`).
 - `--no-config` keeps uv from applying this repository's development constraint
   (setuptools >= 83; vLLM 0.30.0 needs < 81) to the serving environment.
 
@@ -152,7 +160,7 @@ uv run ruff check src tests scripts
 
 The code is released under the [Apache License 2.0](LICENSE). The Bobcat 1.1 weights and
 their NVFP4 checkpoint are released under Apache-2.0 as derivatives of Qwen3.8-27B, and the
-Bobcat Flash 1.1 weights under Apache-2.0 as a derivative of Gemma 4 26B-A4B-it (Apache-2.0).
+Bobcat Flash 1.1 and 1.2 weights under Apache-2.0 as derivatives of Gemma 4 26B-A4B-it (Apache-2.0).
 Datasets keep their own licenses; third-party notices are in [THIRD_PARTY.md](THIRD_PARTY.md)
 and [licenses/](licenses/).
 

@@ -108,7 +108,29 @@ RELEASES = {
         ROOT / "release/bobcat-flash-1.1-manifest.json", None,
         ROOT / "release/hf/bobcat-flash-1.1/bobcat-release-manifest.json", kind="weights",
         weight_hashes_path=("serving_artifacts", "fp8", "files_sha256"),
-        base_model="sanghwa-na/bobcat-flash-1.1", source_label="sanghwa-na/bobcat-flash-1.1 (BF16)"),
+        base_model="sanghwa-na/bobcat-flash-1.1",
+        source_label="sanghwa-na/bobcat-flash-1.1 (BF16)"),
+    # Bobcat Flash 1.2 (2026-10-07): the merged BF16 checkpoint (bobcat.student_merge per adapter,
+    # then scripts/arms12_interp.py, alpha 0.6) and its FP8 build; their file hashes are in the
+    # release manifest as serving_artifacts.merged_bf16 and serving_artifacts.fp8.
+    "bobcat-flash-1.2": Release(
+        "bobcat-flash-1.2", "sanghwa-na/bobcat-flash-1.2",
+        ROOT / "release/hf/bobcat-flash-1.2/README.md",
+        ROOT / "release/hf/bobcat-flash-1.2/assets",
+        ROOT / "release/bobcat-flash-1.2-manifest.json", None,
+        ROOT / "release/hf/bobcat-flash-1.2/bobcat-release-manifest.json", kind="weights",
+        weight_hashes_path=("serving_artifacts", "merged_bf16", "files_sha256"),
+        source_label="google/gemma-4-26B-A4B-it at revision "
+                     "4d7ae4984b7db7de8f8457170b3f1a419ee76d52"),
+    "bobcat-flash-1.2-fp8": Release(
+        "bobcat-flash-1.2-fp8", "sanghwa-na/bobcat-flash-1.2-fp8",
+        ROOT / "release/hf/bobcat-flash-1.2-fp8/README.md",
+        ROOT / "release/hf/bobcat-flash-1.2-fp8/assets",
+        ROOT / "release/bobcat-flash-1.2-manifest.json", None,
+        ROOT / "release/hf/bobcat-flash-1.2/bobcat-release-manifest.json", kind="weights",
+        weight_hashes_path=("serving_artifacts", "fp8", "files_sha256"),
+        base_model="sanghwa-na/bobcat-flash-1.2",
+        source_label="sanghwa-na/bobcat-flash-1.2 (BF16)"),
 }
 COMPILER_FILES = ("tokenizer.json", "tokenizer_config.json", "chat_template.jinja", "config.json",
                   "bobcat-download.json")
@@ -133,6 +155,9 @@ KEY_RENAMES = {"teacher_bobcat1": "teacher"}
 DROP_KEY_PREFIXES = ("usd", "infra/")
 REWRITES = (
     (re.compile(r"infra/\w+/nvfp4_quantize\.py"), "scripts/nvfp4_quantize.py"),
+    # orchestration scripts are internal; the public copy names what they do, not where they run
+    (re.compile(r"infra/\w+/release12_final_job\.sh"), "the release evaluation job"),
+    (re.compile(r"\binfra/\w+/[\w.-]+"), "an internal job script"),
     (re.compile(r"\s*\((?:g7e|g6e|p5|p5e|p5en|p6-b200|p6-b300)\.[0-9a-z]+\)"), ""),
     (re.compile(r"\.aws-local/[\w.-]+(?: \(internal\))?"), "an internal file"),
     (re.compile(r"bobcat-[1]: Qwen3\.8-27B \+ release LoRA"), "Qwen3.8-27B + Bobcat LoRA"),
@@ -361,6 +386,15 @@ def stage_weights(release: Release, weights_dir: Path, compiler_dir: Path, out: 
         if path.name in RECEIPT_PATH_FIELDS:
             data = json.loads(path.read_text())
             data[RECEIPT_PATH_FIELDS[path.name]] = release.source_label
+            if data.get("schema") == "bobcat-arms12-interp-v1":  # 1.2 merge of two merges
+                data.pop("base", None)
+                for side in ("a", "b"):
+                    merge = data.get(f"{side}_merge") or {}
+                    data[side] = (f"{release.source_label} + LoRA "
+                                  f"{merge.get('adapter_sha256', 'unknown')} (bobcat.student_merge)"
+                                  if merge else release.source_label)
+                    if merge:
+                        merge["base"] = release.source_label
             text = json.dumps(data, indent=2, ensure_ascii=False) + "\n"
             if blocked(text, manifest=True):
                 raise SystemExit(f"{path.name} still holds host details after rewriting.")

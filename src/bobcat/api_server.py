@@ -31,6 +31,7 @@ import asyncio
 import copy
 import hmac
 import json
+import math
 import os
 import time
 import uuid
@@ -303,6 +304,37 @@ class TransformersEngine:
         return values
 
 
+KINDS = ("choice", "noul", "score")
+
+
+def parse_temperature(text: str) -> float | dict[str, float]:
+    """`--temperature`: one value for every question type, or one per type as
+    `choice=0.59,noul=0.35,score=0.53` (all three, each finite and > 0)."""
+    if "=" not in text:
+        value = float(text)
+        if not (math.isfinite(value) and value > 0):
+            raise argparse.ArgumentTypeError("The temperature must be finite and > 0.")
+        return value
+    values = {}
+    for part in text.split(","):
+        kind, _, raw = part.partition("=")
+        kind = kind.strip()
+        if kind not in KINDS or kind in values:
+            raise argparse.ArgumentTypeError(f"Unknown or repeated type: {kind!r}.")
+        value = float(raw)
+        if not (math.isfinite(value) and value > 0):
+            raise argparse.ArgumentTypeError(f"The {kind} temperature must be finite and > 0.")
+        values[kind] = value
+    if set(values) != set(KINDS):
+        raise argparse.ArgumentTypeError("Give choice, noul and score temperatures.")
+    return values
+
+
+def per_kind(temperature: float | dict[str, float]) -> dict[str, float]:
+    return dict(temperature) if isinstance(temperature, dict) else dict.fromkeys(KINDS,
+                                                                                 temperature)
+
+
 def billed_tokens(compiler, state, sequences) -> int:
     template = len(compiler.before) + len(compiler.between) + len(compiler.after)
     state_tokens = len(compiler._data(state))
@@ -325,15 +357,17 @@ def validation_error(message: str, loc=("body",)) -> dict:
 @dataclass(frozen=True)
 class Served:
     """One more model a server answers (`create_api(also=...)`): its own engine, compiler
-    (so its own compile, limits and billed token count) and calibration temperature, and
-    the aliases that name it. An engine may be shared with another served model."""
+    (so its own compile, limits and billed token count) and calibration temperature (one, or
+    one per question type), and the aliases that name it. An engine may be shared with
+    another served model."""
     engine: object
     compiler: object
-    temperature: float
+    temperature: float | dict[str, float]
     aliases: frozenset[str] = field(default_factory=frozenset)
 
 
-def create_api(engine, compiler, *, model_name: str, aliases: set[str], temperature: float,
+def create_api(engine, compiler, *, model_name: str, aliases: set[str],
+               temperature: float | dict[str, float],
                models: list[dict], edge_secret: str | None, max_inflight: int = 256,
                also: dict[str, Served] | None = None):
     """`also` adds models answered by the same process (one name each, plus aliases); a
@@ -410,7 +444,7 @@ def create_api(engine, compiler, *, model_name: str, aliases: set[str], temperat
             else:
                 scores = await target.engine.logits(sequences, options,
                                                     common_prefix(sequences))
-                temperatures = {kind: target.temperature for kind in ("choice", "noul", "score")}
+                temperatures = per_kind(target.temperature)
                 result = response(name, contract, scores, temperatures, billed)
                 processed, extra = sum(map(len, sequences)), {}
             validate_response(result, contract, model=name)
@@ -457,7 +491,8 @@ def main():
                         help="folder with the pinned tokenizer and bobcat-download.json")
     parser.add_argument("--adapter", type=Path, help="LoRA folder (transformers engine)")
     parser.add_argument("--quantization", choices=["none", "fp8"], default="none")
-    parser.add_argument("--temperature", type=float, required=True)
+    parser.add_argument("--temperature", type=parse_temperature, required=True,
+                        help="one value, or choice=T,noul=T,score=T")
     parser.add_argument("--name", default="bobcat-1.1")
     parser.add_argument("--release-date", default="2026-09-26")
     parser.add_argument("--identifiers", type=Path,
@@ -502,6 +537,8 @@ def main():
                             prefix_warmup=args.prefix_warmup, schedule=args.schedule,
                             recompute_tokens=args.schedule_recompute_tokens)
     else:
+        if isinstance(args.temperature, dict):
+            raise SystemExit("Per-type temperatures need --engine vllm.")
         from bobcat.student_serve import ServingStudent
 
         engine = TransformersEngine(ServingStudent(

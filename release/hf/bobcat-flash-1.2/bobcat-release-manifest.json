@@ -1,0 +1,462 @@
+{
+  "schema": "bobcat-release-manifest-v1",
+  "name": "bobcat-flash-1.2",
+  "model_id": "bobcat-flash-1.2",
+  "status": "frozen",
+  "frozen_at": "2026-10-06T22:41:41.652774+00:00",
+  "line": "flash",
+  "arm": "M26-0.6",
+  "scope": "Fast Bobcat tier (typed decisions: Choice/Noul/Score), successor of Bobcat Flash 1.1",
+  "base": {
+    "repo": "google/gemma-4-26B-A4B-it",
+    "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+    "license": "Apache-2.0",
+    "architecture_note": "Gemma 4 26B-A4B: 30 layers, sliding-window (1024) + global attention, 128 experts top-8 plus a dense MLP, about 4B active parameters"
+  },
+  "tokenizer": {
+    "tokenizer.json": "cc8d3a0ce36466ccc1278bf987df5f71db1719b9ca6b4118264f45cb627bfe0f",
+    "tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+    "chat_template.jinja": "ae53464bf3be25802b3a5b37def7fd89667067d7577049b3b2d74c4d8de4c6d4"
+  },
+  "weights": {
+    "kind": "merged BF16 checkpoint",
+    "construction": {
+      "base": "g26",
+      "recipe": "interp",
+      "alpha": 0.6,
+      "a": {
+        "adapter_sha256": "7f9ae4d8266da494ff5289f1233073d2f571654f4f4c41d86166583c29a7f39e"
+      },
+      "rule": "a * W_a + (1 - a) * W_b, float32, stored BF16",
+      "tool": "bobcat.student_merge per adapter, then scripts/arms12_interp.py",
+      "tensors_combined": 235,
+      "tensors_equal_copied": 778,
+      "b": {
+        "adapter_sha256": "2304bd8e9d5c11a0a2362dc5dc6dd927b1339cd8760612835ebf9b52e4899ca3"
+      }
+    },
+    "merged_shards_sha256": {
+      "model-00001-of-00002.safetensors": "02e5f6ff5977f57722681537b543ff9a245920ed02e89b4fb9ca80e495aa9a5a",
+      "model-00002-of-00002.safetensors": "b433835dc71d9bfc5ff8534691a2d245b5dc32ee4e45995105343687689b8954"
+    }
+  },
+  "training": {
+    "arm": "T26",
+    "summary": {
+      "steps_run": 1922,
+      "lr": 0.0002,
+      "epochs": 1.0,
+      "lora_rank": 64,
+      "world_size": 8,
+      "tokens_per_batch": 32768,
+      "seed": 20260926,
+      "trainable_parameters": 79994880,
+      "seconds": 12233.95495223999,
+      "gpu": "NVIDIA B200",
+      "resumed_at_step": null
+    },
+    "lineage_flash11": [
+      {
+        "arm": "g26_lora",
+        "teacher": "teacher",
+        "train_source": "full corpus",
+        "lr": 0.0002,
+        "epochs": 1,
+        "lora_rank": 64,
+        "steps": 1401,
+        "seconds": 6385.057453632355
+      },
+      {
+        "arm": "g26_b11",
+        "teacher": "teacher11",
+        "train_source": "full corpus",
+        "lr": 0.0001,
+        "epochs": 0.5,
+        "lora_rank": 64,
+        "steps": 700,
+        "seconds": 3119.0846474170685
+      },
+      {
+        "arm": "g26_b11_mix",
+        "teacher": "teacher11",
+        "train_source": "teacher_training_mixture",
+        "lr": 5e-05,
+        "epochs": 1,
+        "lora_rank": 64,
+        "steps": 214,
+        "seconds": 868.2706663608551
+      }
+    ],
+    "rows": {
+      "v2": 143169,
+      "v2_long": 1151,
+      "corpus": 397487,
+      "mixture": 50227,
+      "l1": 1415
+    },
+    "tokens": {
+      "v2": 101117823,
+      "v2_long": 18597741,
+      "corpus": 176933423,
+      "mixture": 38564858,
+      "l1": 19543403
+    },
+    "teacher_rows": {
+      "rules": {
+        "code_gold_onehot": 20142,
+        "changed_fields": 14591,
+        "human_gold_mix": 7180,
+        "changed_candidates": 12350,
+        "human_gold_glm_disagrees": 3369,
+        "drop_ambigqa": 1500,
+        "human_gold_no_teacher": 1,
+        "teacher_only_routing_hard": 1484,
+        "drop_teacher_only_tradeoff": 1484,
+        "written": 32176
+      },
+      "teachers": "v1 (GLM-5.3-Flash)",
+      "families_kept": {
+        "adequacy": 4982,
+        "adversarial": 2390,
+        "ambiguous": 3169,
+        "judge_hard": 12483,
+        "routing_hard": 3984,
+        "tradeoff": 2000,
+        "trap": 3168
+      }
+    },
+    "recipe": "R recipe (amendment 3: candidate/field-order augmentation, ordinal RPS on Score, beta KL(p_base || q), beta 0.2) on the T rows (amendment 4/4b: full Flash 1.1 product corpus, decision curriculum v2, teacher rows by plan 3.4)",
+    "jev_outputs_used": false,
+    "jevbench_items_used": false,
+    "held_out_task": "product_tool_call",
+    "preregistration_sha256": "db8ae94e50dbf3a53aec4190e09d648870394c9e7133e9065e93fcbc83ffe41d"
+  },
+  "readout": {
+    "contract": "first answer position, offered identifier logits only, piecewise compile, closed JSON by the host",
+    "generated_tokens": 0
+  },
+  "calibration": {
+    "temperature": 0.9232054710275311,
+    "fitted_on": "product eval v2 calibration split",
+    "per_type": {
+      "choice": 0.594604,
+      "noul": 0.353553,
+      "score": 0.529732
+    },
+    "per_type_objective": "max I_type + C_type (official v1.6 C: Choice from hard-tier rows) on the calibration split",
+    "per_type_nll": {
+      "choice": 0.890899,
+      "noul": 1.0,
+      "score": 0.66742
+    },
+    "per_type_fitted_on": "decision curriculum v2 calibration + teacher calibration rows"
+  },
+  "precision": {
+    "serving": "fp8 (vLLM online)",
+    "evaluation_path": "merged BF16 checkpoint, flash_train --eval-only"
+  },
+  "serving": {
+    "server": "bobcat.flash_server (vLLM 0.30.0)",
+    "quantization": "fp8",
+    "max_model_len": 98368,
+    "temperature_flag": "choice=0.594604,noul=0.353553,score=0.529732",
+    "longer_inputs": "refused with HTTP 422, never truncated"
+  },
+  "evaluation": {
+    "gates": {
+      "a_product_dev": {
+        "pass": true,
+        "value": 0.9220858741123977,
+        "ci95": [
+          -0.0043191721500041025,
+          0.0075644034093727
+        ],
+        "minus_flash11": 0.0014271515254720146
+      },
+      "b_injection": {
+        "pass": true,
+        "value": 0.08215962441314555
+      },
+      "d_long_30k_vs_flash11": {
+        "pass": true,
+        "value": 0.08416666666666667,
+        "ci95": [
+          0.06270903010033445,
+          0.10603588907014681
+        ]
+      },
+      "e_96k": {
+        "pass": true,
+        "items": 240,
+        "failed": 0,
+        "http_422": 0,
+        "invalid": 0,
+        "missing": 0
+      },
+      "c_typesafe20": {
+        "value": 0.9027355623100304,
+        "original_bar": 0.915,
+        "passes_original": false,
+        "flash11_same_setup": 0.9118541033434651,
+        "corrected_bar": 0.901854,
+        "passes_corrected": true,
+        "rule_used": "corrected (amendment 7, post hoc, disclosed)",
+        "pass": true
+      },
+      "f_p50": {
+        "server_p50_s": 0.01897117199996501,
+        "client_p50_s": 0.03930283700015025,
+        "gpu": "NVIDIA H100 80GB HBM3",
+        "bar_s": 0.4,
+        "pass": true
+      },
+      "all_pass": true
+    },
+    "jdev": {
+      "capability": 86.01473045658975,
+      "intelligence": 79.41185853784197,
+      "calibration": 92.61760237533753,
+      "temperatures": {
+        "choice": 0.594604,
+        "noul": 0.353553,
+        "score": 0.529732
+      },
+      "noul": [
+        {
+          "n": 660,
+          "abstain_share": 0.0757575757575758,
+          "accuracy_when_decided": 0.9344262295081968,
+          "argmax_accuracy": 0.9121212121212121
+        },
+        {
+          "n": 660,
+          "abstain_share": 0.0757575757575758,
+          "accuracy_when_decided": 0.9344262295081968,
+          "argmax_accuracy": 0.9121212121212121
+        }
+      ],
+      "base_capability": 67.18749572544004,
+      "minus_base": {
+        "capability": 18.8272347311497,
+        "intelligence": 22.333579337496857,
+        "calibration": 15.320890124802531
+      },
+      "minus_base_ci95": {
+        "capability": [
+          16.495168660092688,
+          21.481364044338235
+        ],
+        "intelligence": [
+          19.803960367539247,
+          25.18217312036419
+        ],
+        "calibration": [
+          12.192542712203348,
+          19.01384517067339
+        ]
+      }
+    },
+    "versus_quyet": {
+      "le10": {
+        "items": 2526,
+        "quyet": {
+          "capability": 77.79777324408734,
+          "intelligence": 67.23803850666182,
+          "calibration": 88.35750798151285
+        },
+        "arm": {
+          "capability": 85.52351638922772,
+          "intelligence": 78.82767722827391,
+          "calibration": 92.21935555018155
+        },
+        "arm_minus_quyet": {
+          "capability": 7.725743145140385,
+          "intelligence": 11.58963872161209,
+          "calibration": 3.8618475686686935
+        },
+        "ci95": {
+          "capability": [
+            5.385161172543235,
+            10.413772081893242
+          ],
+          "intelligence": [
+            8.351453440158991,
+            14.46617132681547
+          ],
+          "calibration": [
+            0.9607644189298128,
+            7.6203136680672685
+          ]
+        }
+      },
+      "all": {
+        "items": 3030,
+        "quyet": {
+          "capability": 74.52152035890285,
+          "intelligence": 60.68553273629285,
+          "calibration": 88.35750798151285
+        },
+        "arm": {
+          "capability": 86.01473045658975,
+          "intelligence": 79.41185853784197,
+          "calibration": 92.61760237533753
+        },
+        "arm_minus_quyet": {
+          "capability": 11.493210097686898,
+          "intelligence": 18.726325801549116,
+          "calibration": 4.260094393824673
+        },
+        "ci95": {
+          "capability": [
+            9.336889355247223,
+            14.377173929665744
+          ],
+          "intelligence": [
+            15.9566693099664,
+            21.701259691235485
+          ],
+          "calibration": [
+            1.5276860277550952,
+            8.226805436680465
+          ]
+        }
+      }
+    },
+    "jdev_long_capability": 53.44972416444537,
+    "note": "development measurements; JDev is our own set, not JevBench"
+  },
+  "post_hoc_changes": [
+    "Gate (c) of the Flash line was corrected after the 26B values were seen (amendment 7): TypeSafe 20 >= Flash 1.1 on the same setup - 1.0 pt; both readings are reported."
+  ],
+  "disclosures": [
+    "Gate (c) of the Flash line was corrected after the 26B values were seen (amendment 7): TypeSafe 20 >= Flash 1.1 on the same setup - 1.0 pt; both readings are reported.",
+    "Training rows were capped at 32,768 tokens (amendment 2); 64K and 96K inputs are outside the training distribution and were measured, not trained.",
+    "Tool-call review was never trained (held-out product task).",
+    "No Jev output was used anywhere; Jev was never called.",
+    "JevBench items were never used for training, calibration or selection."
+  ],
+  "final_evaluation": {
+    "status": "sealed; to be opened once by the release evaluation job",
+    "data_sha256": "0588d5e183597be3fe644ea7014eb61c3075616a281f09c3e1eb264943e089fc",
+    "rows": 1609,
+    "sensitivity_ids_sha256": "182256b240a9413fe7a875f8b892e6294f30f40565834f3785c353700ba885bd",
+    "sensitivity_rows": 50,
+    "comparisons": {
+      "bobcat-flash-1.1": {
+        "adapter_sha256": "2304bd8e9d5c11a0a2362dc5dc6dd927b1339cd8760612835ebf9b52e4899ca3",
+        "temperature": 0.8911980656311957,
+        "path": "Gemma 4 BF16 + unmerged LoRA (flash_train --eval-only)"
+      },
+      "bobcat-1.1": {
+        "adapter_sha256": "7351d959b66ec8c425fc95bcc76727a722e9d3f763ad45c90c44d620bec583b2",
+        "temperature": 1.200767737961694,
+        "path": "Qwen3.8-27B BF16 + unmerged LoRA (student_train --eval-only)"
+      }
+    },
+    "headline": "task macro accuracy over final3's tasks, failures count as wrong, on the evaluation path; paired component bootstrap 95% intervals candidate - Flash 1.1 and candidate - Bobcat 1.1, on all rows and without the sensitivity rows",
+    "secondary": "the same rows served in FP8 (vLLM, engine path), task macro",
+    "release_threshold": 0.9221,
+    "decision_rule": "bobcat-flash-1.2 is released only if its final3 headline >= 92.21% (plan); the line's gates already passed; final3 never changes the candidate or a setting",
+    "one_opening": "release12_final_job.sh refuses a second opening (S3 marker)"
+  },
+  "public231": {
+    "harness": "fstandhartinger/jevbench bb05a33, typesafe adapter, defaults, serial",
+    "runs": 3,
+    "served": "bobcat.flash_server FP8 on one GPU, --temperature choice=,noul=,score= (the per-type temperatures), --max-model-len 98368; three fresh servers",
+    "headline": "scripts/jdev_capability.py score on the replies as served, official-form v1.6 C",
+    "secondary": [
+      "the product temperature for every type (the same replies re-tempered by T_product / T_type, exactly softmax(z / T_product))",
+      "scripts/jevbench_capability.py reconstruction per run"
+    ],
+    "comparisons": "Quyet-1.0-Large (3 runs, its runtime), Bobcat 1.1, Flash 1.1, Gemma 4 26B-A4B and 31B zero-shot",
+    "use": "report and the plan 3.2 confidence bar; never selection or tuning"
+  },
+  "source": {
+    "files_sha256": {
+      "src/bobcat/arms12_train.py": "a3e7661bcb80faf9dbdbfe939f139120b5bbd738cffc1b44387f394d9243c513",
+      "src/bobcat/arms12_data.py": "97e75b8f3c3223cf79835ce057b11c652b3d77015228896b3e682f35d986dcd3",
+      "src/bobcat/arms12_rdata.py": "d26bf6d20cfb68d2f46f0efb36cba31005a705eb0be59a082ca5616e67b36364",
+      "src/bobcat/arms12_tdata.py": "c0782668748725cabf4e2c0e7092a2bdba7e5ae6c98dc092074de0e132ddbf66",
+      "src/bobcat/decision_curriculum_v2.py": "d752263f3db7a4020e3e731e237f795d166639122f4261984d4da8a8f8e709fd",
+      "src/bobcat/teacher_labels_v12.py": "ffc4cb195e8c48b08e764f3744e9ea9fb6e3dc8eb5e75d2ed0d66e173314fac1",
+      "src/bobcat/teacher_reasoning_v12.py": "345444e32fd0df6190d0d2883d2773095e37cac9b5a788af3ef7bfe60fb749d3",
+      "src/bobcat/flash_train.py": "111925fd2335f95e87f06c62652f8cfd57cb60afd802dc2f2bcac07a572d66c4",
+      "src/bobcat/flash_server.py": "34789af648897d98604d2fb7994526f200cdc98dd0a99d14b2ef3fb7ac95890b",
+      "src/bobcat/api_server.py": "81c377558818f253ea5ff41bf95b31c89135b3ec51117c729e1150d1b5f2fae2",
+      "src/bobcat/student_merge.py": "f9783bc02662701d0541e3112633edd09695cd2ba0d7912508d2bdd179886f85",
+      "src/bobcat/student_readout.py": "f8d3ceb8e1f335093b0db2f3f6702a239ff12743eedab09a64462ffd7daa8f33",
+      "scripts/arms12_interp.py": "be8af6470bf28aab226ac6a875cde741b4aeb6951556e7aa203a2abd5ef1a660",
+      "scripts/jdev_capability.py": "0aa5eca4b0e4471d3cb76f4c0399a321f90f96cc5dd06948dab800530f4bd6a2",
+      "scripts/jevbench_capability.py": "a8da8b78bb53bd5f10995401d1dce940ae8ae4056780cf2e2fa56215c4204c8b",
+      "scripts/final_leak_scan.py": "35c5e99bc3d0e6d78929c6e68d9692be12ab20f3a9e584fb29eb405e4f4cb5ad"
+    }
+  },
+  "serving_artifacts": {
+    "merged_bf16": {
+      "added_at": "2026-10-07T01:22:18Z",
+      "note": "Additive ready-to-serve checkpoint of the frozen weights above: the merged BF16 folder built by the release evaluation job `build` on the opening host (RTX PRO 6000), shard hashes equal to weights.merged_shards_sha256 (also rebuilt bit-identically on H100 and B200). Every frozen field is unchanged.",
+      "derived_from": {
+        "construction": "weights.construction (W0 + 0.6 dT26 + 0.4 dFlash1.1)",
+        "base": {
+          "repo": "google/gemma-4-26B-A4B-it",
+          "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52"
+        }
+      },
+      "dtype": "bfloat16",
+      "files_sha256": {
+        "model-00001-of-00002.safetensors": "02e5f6ff5977f57722681537b543ff9a245920ed02e89b4fb9ca80e495aa9a5a",
+        "model-00002-of-00002.safetensors": "b433835dc71d9bfc5ff8534691a2d245b5dc32ee4e45995105343687689b8954",
+        "model.safetensors.index.json": "907826a6e46ff454272bd6db1fee629d5531a2303be22986d825a0871d7dc7a7",
+        "config.json": "ed0c1eb3633de771906e9ba004a44cc5635bcc06ee2062077c3d2e88a50707d3"
+      }
+    },
+    "fp8": {
+      "added_at": "2026-10-07T02:22:19Z",
+      "note": "Additive pre-quantized FP8 checkpoint for the Bobcat Flash Space (published as sanghwa-na/bobcat-flash-1.2-fp8); the weights, base revision, tokenizer and every frozen field are unchanged. Built after the sealed final; nothing here changed a setting. Jev was not called.",
+      "derived_from": "the merged BF16 checkpoint in merged_bf16 (rebuilt from the two adapters and checked against merged_bf16.files_sha256)",
+      "tool": "scripts/fp8_quantize.py (llm-compressor 0.14.0, transformers 5.17.0, torch 2.13.0): FP8_DYNAMIC, float8_e4m3fn weights with one scale per output channel, activations quantized per token at run time (no calibration data); compressed-tensors format (vLLM: --quantization none); the 30 fused expert blocks linearized into one Linear per expert first (11,520 expert projections quantized)",
+      "kept_bf16": "lm_head, embeddings, norms, the 30 routers, the vision tower (205 dense and 11,520 expert projections quantized)",
+      "files_sha256": {
+        "model-00001-of-00002.safetensors": "8d041fdbf432bb4aa2c4485577258303ea186d4178b4794b5d4ae1afe39e7d99",
+        "model-00002-of-00002.safetensors": "8a495d4500de7acf6fb895c4452d532145035c1728da84d0d2dcf169bc840a97",
+        "model.safetensors.index.json": "af4ed77157e6a9b1597771c024d54a6e45b355376b759ae108d45905525c1d5c",
+        "config.json": "391a2e8a83f8148ab20bd7e4b628ff933e448b97b8179913660837abed188073"
+      },
+      "size_bytes": 27200044105,
+      "dev_against_bf16_evaluation_path": {
+        "rows": 3188,
+        "engine": "vLLM 0.30.0, one RTX PRO 6000, --quantization none",
+        "bf16_evaluation_path": {
+          "accuracy": 0.9225,
+          "task_macro": 0.9221
+        },
+        "fp8_checkpoint": {
+          "accuracy": 0.9206,
+          "task_macro": 0.921
+        },
+        "argmax_agreement": 0.9871,
+        "disagreements": 41,
+        "near_tie_rows": 61,
+        "minus_bf16": -0.0019,
+        "minus_bf16_95ci": [
+          -0.0054,
+          0.0015
+        ]
+      },
+      "typesafe20_served": {
+        "server": "bobcat.flash_server --quantization none, per-type temperatures, --max-model-len 98368, vLLM 0.30.0, one RTX PRO 6000, localhost HTTP",
+        "agreement_common": 0.8845,
+        "workflow_macro": 0.8041,
+        "questions": 329,
+        "median_case_seconds": 0.332,
+        "compare": "the BF16 weights served in FP8 at load (the release configuration) agreed on 90.27% (evaluation server) and 90.58% (clean install, RTX PRO 6000)"
+      },
+      "w1_p50_ms": 24.6,
+      "status": "a different numerical artifact from the evaluated weights; the figures above are its own"
+    }
+  },
+  "public_copy": {
+    "derived_from_sha256": "8821885834a632a4bf8e3ac310308c35b5cc708797562c9b5687e6321bce07af",
+    "changes": "storage locations, cost figures, host and instance details, internal report and orchestration paths, and results of models other than this release and its untrained base removed; the NVFP4 quantizer named by its public path, scripts/nvfp4_quantize.py; nothing else changed"
+  }
+}

@@ -74,6 +74,7 @@ scripts/*
 !scripts/long_context_eval.py
 !scripts/nvfp4_quantize.py
 !scripts/fp8_quantize.py
+!scripts/arms12_interp.py
 !scripts/quant_drift.py
 !scripts/route_dev_eval.py
 !scripts/semif_bench.py

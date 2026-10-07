@@ -348,3 +348,33 @@ def test_per_question_temperatures_build_the_same_reply_as_one_temperature(tmp_p
     assert mixed["answers"]["c"] != one["answers"]["c"]
     with pytest.raises(ValueError):
         api_server.build_response("m", questions, scores, [0.9, 0.9], 12)
+
+
+def test_temperature_parses_one_value_or_one_per_question_type():
+    assert api_server.parse_temperature("0.9232") == 0.9232
+    assert api_server.parse_temperature("choice=0.59, noul=0.35,score=0.53") == {
+        "choice": 0.59, "noul": 0.35, "score": 0.53}
+    for bad in ["0", "-1", "nan", "inf", "choice=0.5,noul=0.4", "choice=1,noul=1,score=1,x=1",
+                "choice=1,choice=1,noul=1", "choice=0,noul=1,score=1"]:
+        with pytest.raises((api_server.argparse.ArgumentTypeError, ValueError)):
+            api_server.parse_temperature(bad)
+
+
+def test_per_type_temperatures_reach_only_their_question_type(tmp_path):
+    def answers(temperature):
+        pinned = student(tmp_path)
+        compiler = StudentCompiler(tmp_path, pinned, ["A", "B", "C"], max_branch_tokens=4096,
+                                   piecewise=True)
+        app = api_server.create_api(FakeEngine(), compiler, model_name="bobcat-1.1",
+                                    aliases={"bobcat-latest"}, temperature=temperature,
+                                    models=MODELS, edge_secret="s3cret")
+        reply = TestClient(app).post("/v1/systemone", json=payload(),
+                                     headers={"x-bobcat-edge-secret": "s3cret"})
+        assert reply.status_code == 200
+        return reply.json()["answers"]
+
+    one = answers(1.0)
+    split = answers({"choice": 0.5, "noul": 1.0, "score": 1.0})
+    assert split["n"] == one["n"]
+    assert split["q"]["choice"] == one["q"]["choice"]
+    assert split["q"] != one["q"]

@@ -60,13 +60,14 @@ def build_compiler(model_dir: Path, identifiers_path: Path, max_tokens: int, *, 
 def main():
     import uvicorn
 
-    from bobcat.api_server import create_api, parse_engine_args
+    from bobcat.api_server import create_api, parse_engine_args, parse_temperature
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--engine", choices=("vllm", "packed"), default="vllm")
     parser.add_argument("--model", type=Path, required=True)
     parser.add_argument("--compiler-model", type=Path, required=True)
-    parser.add_argument("--temperature", type=float, required=True)
+    parser.add_argument("--temperature", type=parse_temperature, required=True,
+                        help="one value, or choice=T,noul=T,score=T")
     parser.add_argument("--name", default="bobcat-flash-1.1")
     parser.add_argument("--release-date", default="2026-09-26")
     parser.add_argument("--identifiers", type=Path,
