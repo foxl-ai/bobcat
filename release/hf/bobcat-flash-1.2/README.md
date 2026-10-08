@@ -217,8 +217,9 @@ release gates used.
 20 cases, 329 questions answered by every published system. Agreement with TypeSafe's
 reference answers: **90.27%** (Jev 90.9%, published; same base zero-shot 89.67%).
 Mean of the four workflows' agreement: 83.7% (Jev 86.5%, published). The release server on an
-RTX PRO 6000 (the clean install above) agreed on 90.6%; the gate value 90.27% is from the
-evaluation server.
+RTX PRO 6000 (the clean install above) agreed on 90.6%, and a second clean install from the
+public repositories on 89.97%; the gate value 90.27% is from the evaluation server.
+TypeSafe 20 (329 questions; one question = 0.30 pt) varies between fresh FP8 servers: 89.97–90.6% across runs. The gate run was 90.27%; the corrected Flash-line bar was 90.19%.
 
 ### Wrong answers named inside the state
 

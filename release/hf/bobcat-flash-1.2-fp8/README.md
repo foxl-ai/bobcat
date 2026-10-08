@@ -78,7 +78,7 @@ FP8 minus BF16: -0.19 points [-0.54, +0.15]; 41 answers changed, mostly near-tie
 `bobcat.flash_server` over localhost HTTP with the command above, TypeSafe's 20 workflow cases
 agreed with the reference on **88.4%** of 329 questions (no failed request), at a median 0.33 s
 per case; the BF16 weights of the main repository, served in FP8 at load (`--quantization fp8`),
-agreed on 90.3% and 90.6% in two runs. Where TypeSafe-style workflows matter, serve the main
+agreed on 90.3% and 90.6% in two runs. TypeSafe 20 (329 questions; one question = 0.30 pt) varies between fresh FP8 servers: 89.97–90.6% across runs. The gate run was 90.27%; the corrected Flash-line bar was 90.19%. Where TypeSafe-style workflows matter, serve the main
 repository. One decision (512 tokens, 8 candidates) takes 24.6 ms at p50 in the vLLM engine.
 
 ## Provenance

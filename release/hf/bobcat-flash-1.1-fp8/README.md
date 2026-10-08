@@ -17,6 +17,8 @@ tags:
 - guardrails
 ---
 
+**Update (2026-10-08):** Bobcat Flash 1.2 is available: https://huggingface.co/sanghwa-na/bobcat-flash-1.2
+
 # Bobcat Flash 1.1 FP8
 
 Technical write-up: **[foxl.ai/blog/bobcat-typed-decisions](https://foxl.ai/blog/bobcat-typed-decisions)**
