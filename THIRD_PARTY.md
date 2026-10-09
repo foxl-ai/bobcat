@@ -252,6 +252,26 @@ temperatures and in the development set; **AmbigQA** (Min et al., 2020, `sewon/a
 No output of Jev (TypeSafe) was used for training, distillation, reward or calibration, and no
 JevBench item was used for training, calibration, selection or prompt design.
 
+## Bobcat 1.2
+
+Bobcat 1.2 is one LoRA adapter trained on `google/gemma-4-31B-it`, revision
+`842da3794eaa0b77d5f08bae87a17459d91ff475`, released by Google DeepMind under the Apache License
+2.0 (the [Gemma 4 license](https://ai.google.dev/gemma/docs/gemma_4_license) page is the Apache
+License 2.0 text); its tokenizer, tokenizer configuration and chat template are byte-identical to
+those of `google/gemma-4-26B-A4B-it` above. It is published merged into that model (BF16, and an
+FP8 build), with the license text and a NOTICE in each Hugging Face repository.
+
+Its training rows (`src/bobcat/f13_data.py`) are a task-balanced sample of the Bobcat Flash 1.1
+corpus, product rows of that corpus and their long padded copies, and Bobcat 1.1's derived
+injection rows with the clean rows they were made from; all their sources are listed above. It
+uses none of the data added for Bobcat Flash 1.2 and no output of GLM-5.3-Flash, gpt-oss or any
+other third-party model: its soft targets are Bobcat 1.1's distributions (`sanghwa-na/bobcat-1.1`,
+Apache-2.0), and gold labels come from the source datasets and construction rules.
+
+Calibration only (never trained on): **typed-decisions** (`LocalLLaMA/typed-decisions`, `all` test
+split, revision `d0e2f0c4`, Apache-2.0); the Choice and Score temperatures are fitted by log-loss on
+its even IDs and reported on its odd IDs (`scripts/f13_td_fit.py`).
+
 ## Evaluation-only data
 
 KoBEST (above), KMMLU, HAE-RAE Bench 1.1, CLIcK, MMLU and HellaSwag were used only

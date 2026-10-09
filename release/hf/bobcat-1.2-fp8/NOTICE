@@ -1,0 +1,19 @@
+Bobcat 1.2 FP8 (sanghwa-na/bobcat-1.2-fp8)
+Copyright 2026 The Bobcat Authors
+
+These weights are the BF16 checkpoint of sanghwa-na/bobcat-1.2 (a Bobcat LoRA adapter merged into
+Gemma 4 31B-it, google/gemma-4-31B-it, revision 842da3794eaa0b77d5f08bae87a17459d91ff475, by
+Google DeepMind) quantized to FP8 (FP8_DYNAMIC, compressed-tensors) with llm-compressor; the
+output head, embeddings and vision tower stay BF16.
+
+Gemma 4 is released under the Apache License, Version 2.0
+(https://ai.google.dev/gemma/docs/gemma_4_license); the license text is included here as
+LICENSE, and this derivative is released under the same license. The tokenizer, chat
+template, processor and configuration files are Google DeepMind's, unchanged. The files
+under compiler/ are the base model's tokenizer, chat template and configuration at the
+pinned revision, with the download receipt the Bobcat compiler checks.
+
+The adapter was trained on gold labels and on teacher distributions from the Bobcat 1.1
+adapter of Qwen3.8-27B (Apache-2.0, by the Qwen team). Its training data keep their own
+licenses; see THIRD_PARTY.md in https://github.com/foxl-ai/bobcat. Bobcat is an independent
+project and is not affiliated with or endorsed by Google or the Qwen team.

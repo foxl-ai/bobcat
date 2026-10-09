@@ -82,6 +82,9 @@ scripts/*
 !scripts/state_cache_check.py
 !scripts/add_serving_artifact.py
 !scripts/length_route_select.py
+!scripts/f13_td_fit.py
+!scripts/f13_label_audit.py
+!scripts/jevbench_capability.py
 tests/test_aws_budget.py
 tests/test_checkpoint_gpu_profile.py
 tests/test_finish_gpu_boot.py

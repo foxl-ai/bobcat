@@ -131,6 +131,26 @@ RELEASES = {
         weight_hashes_path=("serving_artifacts", "fp8", "files_sha256"),
         base_model="sanghwa-na/bobcat-flash-1.2",
         source_label="sanghwa-na/bobcat-flash-1.2 (BF16)"),
+    # Bobcat 1.2 (31B, 2026-10-09): base31 + one adapter merged with bobcat.student_merge, and its
+    # FP8 build; file hashes under serving_artifacts.merged_bf16 / .fp8 of the frozen manifest.
+    "bobcat-1.2": Release(
+        "bobcat-1.2", "sanghwa-na/bobcat-1.2",
+        ROOT / "release/hf/bobcat-1.2/README.md",
+        ROOT / "release/hf/bobcat-1.2/assets",
+        ROOT / "release/bobcat-1.2-manifest.json", None,
+        ROOT / "release/hf/bobcat-1.2/bobcat-release-manifest.json", kind="weights",
+        weight_hashes_path=("serving_artifacts", "merged_bf16", "files_sha256"),
+        source_label="google/gemma-4-31B-it at revision "
+                     "842da3794eaa0b77d5f08bae87a17459d91ff475"),
+    "bobcat-1.2-fp8": Release(
+        "bobcat-1.2-fp8", "sanghwa-na/bobcat-1.2-fp8",
+        ROOT / "release/hf/bobcat-1.2-fp8/README.md",
+        ROOT / "release/hf/bobcat-1.2-fp8/assets",
+        ROOT / "release/bobcat-1.2-manifest.json", None,
+        ROOT / "release/hf/bobcat-1.2/bobcat-release-manifest.json", kind="weights",
+        weight_hashes_path=("serving_artifacts", "fp8", "files_sha256"),
+        base_model="sanghwa-na/bobcat-1.2",
+        source_label="sanghwa-na/bobcat-1.2 (BF16)"),
 }
 COMPILER_FILES = ("tokenizer.json", "tokenizer_config.json", "chat_template.jinja", "config.json",
                   "bobcat-download.json")
@@ -170,6 +190,9 @@ REWRITES = (
     (re.compile(r"is unchanged\sfrom the frozen file"), "is identical to the frozen file"),
     # The ready-to-serve Flash weights were published under the adapter's name, not "-merged".
     (re.compile(r"sanghwa-na/bobcat-flash-1\.1-merged"), "sanghwa-na/bobcat-flash-1.1"),
+    # the 31B Bobcat 1.2 (2026-10-09): internal step labels of its plan are not model names
+    (re.compile(r"plan 1\.3 step (\d)"), r"release plan step \1"),
+    (re.compile(r"reports/[\w.-]+\.md(?: (?:section|step) [\w.]+)?"), "the release plan"),
 )
 # Named so a hit can be reported without echoing the text around it.
 BLOCKED = {
