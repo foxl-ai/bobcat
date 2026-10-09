@@ -20,7 +20,7 @@ tags:
 
 Technical write-up: **[foxl.ai/blog/bobcat-typed-decisions](https://foxl.ai/blog/bobcat-typed-decisions)**
 
-[Bobcat 1.2](https://huggingface.co/sanghwa-na/bobcat-1.2) · [Code on GitHub](https://github.com/foxl-ai/bobcat)
+[Bobcat 1.2](https://huggingface.co/sanghwa-na/bobcat-1.2) · [Try it in the Space](https://huggingface.co/spaces/sanghwa-na/bobcat) · [Code on GitHub](https://github.com/foxl-ai/bobcat)
 
 A pre-quantized FP8 checkpoint of [Bobcat 1.2](https://huggingface.co/sanghwa-na/bobcat-1.2),
 the typed-decision model Bobcat on Gemma 4 31B: you send a state and questions whose answers
@@ -32,7 +32,8 @@ This repository, `sanghwa-na/bobcat-1.2-fp8`, is the BF16 weights of
 [sanghwa-na/bobcat-1.2](https://huggingface.co/sanghwa-na/bobcat-1.2) quantized to FP8
 (33.3 GB, FP8_DYNAMIC): float8_e4m3fn weights with one scale per output channel,
 activations quantized per token at run time, in the compressed-tensors format that vLLM loads
-as it is.
+as it is. It is the checkpoint the [Bobcat Space](https://huggingface.co/spaces/sanghwa-na/bobcat)
+serves.
 
 ## Serve
 
