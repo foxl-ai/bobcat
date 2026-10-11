@@ -282,3 +282,29 @@ publishes at evals.typesafe.ai; those files are fetched at run time by
 benchmark bundle (`TheoLeeCJ/SemIf-OpenJev`, MIT), including its Every lab rows and the
 Jev figures TypeSafe released for 102 aligned rows, was used only for evaluation through
 `scripts/semif_bench.py` with SemIf's own evaluators; its rows are not redistributed.
+## Bobcat 1.3 skill data
+
+Bobcat 1.3 (2026-10-11) adds questions built from these public datasets with `src/bobcat/dc13_skills.py` (one question per row, the datasets' own labels; revisions pinned). Each keeps its own license; no text written by a model was used.
+
+| Dataset | Revision | License | Attribution |
+|---|---|---|---|
+| [AmazonScience/massive](https://huggingface.co/datasets/AmazonScience/massive) | `ed58ac423a2f` | CC-BY-4.0 | FitzGerald et al. (2022), MASSIVE |
+| [tau/commonsense_qa](https://huggingface.co/datasets/tau/commonsense_qa) | `94630fe30dad` | MIT | Talmor et al. (2019), CommonsenseQA |
+| [allenai/qasc](https://huggingface.co/datasets/allenai/qasc) | `a34ba204eb9a` | CC-BY-4.0 | Khot et al. (2020), QASC |
+| [openlifescienceai/medmcqa](https://huggingface.co/datasets/openlifescienceai/medmcqa) | `91c6572c4540` | Apache-2.0 | Pal et al. (2022), MedMCQA |
+| [GBaker/MedQA-USMLE-4-options](https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options) | `0fb93dd23a73` | CC-BY-4.0 (upstream MIT) | Jin et al. (2021), MedQA |
+| [derek-thomas/ScienceQA](https://huggingface.co/datasets/derek-thomas/ScienceQA) | `f18b0a70359e` | CC-BY-SA-4.0 | Lu et al. (2022), ScienceQA |
+| [deepmind/aqua_rat](https://huggingface.co/datasets/deepmind/aqua_rat) | `33301c6a050c` | Apache-2.0 | Ling et al. (2017), AQuA-RAT |
+| [coref-data/gap_raw](https://huggingface.co/datasets/coref-data/gap_raw) | `b3cb9f80cfad` | Apache-2.0 | Webster et al. (2018), GAP |
+| [tasksource/wice](https://huggingface.co/datasets/tasksource/wice) | `49055086c199` | CC-BY-SA-4.0 | Kamoi et al. (2023), WiCE |
+| [tals/vitaminc](https://huggingface.co/datasets/tals/vitaminc) | `be6febb761b0` | CC-BY-SA-3.0 | Schuster et al. (2021), VitaminC |
+| [McGill-NLP/FaithDial](https://huggingface.co/datasets/McGill-NLP/FaithDial) | `7a414e80725e` | MIT | Dziri et al. (2022), FaithDial |
+| [ibm-research/argument_quality_ranking_30k](https://huggingface.co/datasets/ibm-research/argument_quality_ranking_30k) | `590726b3765b` | CC-BY-3.0 | Gretz et al. (2020), IBM Project Debater |
+| [Lots-of-LoRAs/task1488_sarcasmdetection_headline_classification](https://huggingface.co/datasets/Lots-of-LoRAs/task1488_sarcasmdetection_headline_classification) | `00a5979fea2e` | Apache-2.0 | Misra & Arora (2023) headlines; Wang et al. (2022) Super-NaturalInstructions |
+| [theatticusproject/maud](https://huggingface.co/datasets/theatticusproject/maud) | `37d5c3b95d18` | CC-BY-4.0 | Wang et al. (2023), MAUD (The Atticus Project) |
+| [coastalcph/lex_glue](https://huggingface.co/datasets/coastalcph/lex_glue) | `c23fdff1a6bf` | CC-BY-4.0 | Tuggener et al. (2020), LEDGAR; Chalkidis et al. (2022), LexGLUE |
+| [coastalcph/lex_glue](https://huggingface.co/datasets/coastalcph/lex_glue) | `c23fdff1a6bf` | CC-BY-4.0 | Lippi et al. (2019), CLAUDETTE; Chalkidis et al. (2022), LexGLUE |
+| [CreativeLang/ColBERT_Humor_Detection](https://huggingface.co/datasets/CreativeLang/ColBERT_Humor_Detection) | `2bb7d6bce15e` | CC-BY-2.0 | Annamoradnejad & Zoghi (2020), ColBERT |
+
+Held out of every training file, used only to check generalization: [google-research-datasets/go_emotions](https://huggingface.co/datasets/google-research-datasets/go_emotions) (Apache-2.0), [ChilleD/StrategyQA](https://huggingface.co/datasets/ChilleD/StrategyQA) (MIT), [allenai/quartz](https://huggingface.co/datasets/allenai/quartz) (CC-BY-4.0), [google-research-datasets/paws](https://huggingface.co/datasets/google-research-datasets/paws) (free use with attribution (Google PAWS)), [hendrycks/ethics](https://huggingface.co/datasets/hendrycks/ethics) (MIT), [sonos-nlu-benchmark/snips_built_in_intents](https://huggingface.co/datasets/sonos-nlu-benchmark/snips_built_in_intents) (CC0-1.0).
+
