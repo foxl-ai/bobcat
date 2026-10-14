@@ -20,6 +20,12 @@ tags:
 
 [Bobcat 1.3](https://huggingface.co/sanghwa-na/bobcat-1.3) · [Code on GitHub](https://github.com/foxl-ai/bobcat)
 
+**Update (2026-10-14):** Bobcat 1.3 is in the #3 group (tied) on the
+[Jev Decision Index 0.3.2](https://huggingface.co/spaces/multimodalart/jev-decision-index?model=bobcat-1.3)
+Full score, at 62.8 against Jev's 60.1 on the same cases. The maintainers served the BF16 weights
+of [sanghwa-na/bobcat-1.3](https://huggingface.co/sanghwa-na/bobcat-1.3) in FP8 at load, not this
+checkpoint; the details are on that card.
+
 A pre-quantized FP8 checkpoint of [Bobcat 1.3](https://huggingface.co/sanghwa-na/bobcat-1.3), the
 typed-decision model Bobcat on Gemma 4 31B: you send a state and questions whose answers you name,
 and it returns a probability for every answer you named; it never generates text. **Evaluation,

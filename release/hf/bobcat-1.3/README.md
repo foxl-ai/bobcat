@@ -41,6 +41,12 @@ datasets:
 
 **Bobcat 1.3** · [Bobcat 1.3 FP8](https://huggingface.co/sanghwa-na/bobcat-1.3-fp8) · [Bobcat 1.2](https://huggingface.co/sanghwa-na/bobcat-1.2) · [Bobcat Flash 1.2](https://huggingface.co/sanghwa-na/bobcat-flash-1.2) · [Code on GitHub](https://github.com/foxl-ai/bobcat)
 
+**Update (2026-10-14):** on the [Jev Decision Index 0.3.2](https://huggingface.co/spaces/multimodalart/jev-decision-index?model=bobcat-1.3),
+Bobcat 1.3 scores **62.8** on the Full score and is in the **#3 group (tied)** with Perplexity
+Decider v1.1 (62.8) and Darwin-27B-ZTC (62.5), fifth by score of 166 entries and above Jev (60.1)
+on the same cases. The Full score is 80% private tests that the maintainers ran themselves; see
+"Decision Index 0.3.2 (official)" under Evaluation.
+
 Bobcat is a **typed-decision model**. You send a state (text or JSON) and questions whose
 possible answers you define in the request; Bobcat returns a probability for every answer you
 named, and nothing else. It never generates text: it reads the logits of the offered candidates
@@ -58,6 +64,7 @@ and it reads inputs of up to 98,368 tokens without truncating them.
 
 | | Bobcat 1.3 | Bobcat 1.2 (same measurement) |
 |---|---:|---:|
+| Jev Decision Index 0.3.2, Full score (official; 80% the maintainers' private tests) | **62.8**, #3 tied of 166 (Jev 60.1) | not on the board |
 | Sealed final, four tasks (1,609 decisions, opened once) | **94.49%** | 94.75% |
 | Six-task development evaluation (3,188 decisions) | **92.95%** | 92.94% |
 | TypeSafe's published workflow examples (329 questions) | **92.10%** | 90.88% |
@@ -205,7 +212,31 @@ rows are different data); in Bobcat 1.2 it was held out.
 - Held-out sets per source (Bobcat 1.3 / 1.2): GoEmotions 53.9 / 54.7, StrategyQA 59.3 / 53.3,
   QuaRTz 88.0 / 87.3, PAWS 63.3 / 62.7, ETHICS justice 77.3 / 75.3, SNIPS 97.8 / 97.8.
 
-### JevBench-format decisions
+### Decision Index 0.3.2 (official)
+
+Measured by the [Jev Decision Index](https://huggingface.co/spaces/multimodalart/jev-decision-index?model=bobcat-1.3)
+maintainers, not by us (Decision Index PR #146, 2026-10-12 batch; read from the board's
+`data/v03.json`, generated 2026-10-14T09:16Z). The Full score is 0.20 x public + 0.50 x private
+tests of the same skills on fresh data + 0.30 x private tasks from new domains, each part equated
+onto one scale. The private sets are not published.
+
+| | Bobcat 1.3 | Jev, same cases |
+|---|---:|---:|
+| **Full score** | **62.83** | 60.11 |
+| Rank | #3 (tied with Perplexity Decider v1.1 62.75 and Darwin-27B-ZTC 62.46); fifth by score of 166 entries | #4 (tied) |
+| Public benchmarks (our submitted run, rescored by the maintainers) | 59.31 (#19 on the public score alone) | 57.96 |
+| Private tests, same skills: raw / on the public scale | 59.90 / 59.54 | 58.04 / 57.66 |
+| Private tasks, new domains: raw / on the public scale | 58.71 / 70.65 | 54.98 / 65.63 |
+| Requests answered | 110,201 of 110,201 | |
+| Single-request latency, median / p95 (one RTX PRO 6000) | 64 / 767 ms | |
+
+- The maintainers adopted our public 0.3 run (their rescore, 59.31, equals our claim) and ran the
+  private tests on one RTX PRO 6000 with the Quickstart's serving: vLLM's online FP8 of these BF16
+  weights at load. Decision agreement with our submitted rows was 98.44% on 900 rows, which passes
+  the board's quantized bar (96%) and would not pass its BF16 bar (98.5%).
+- As the board notes, half of the public suite's items were used to choose among the candidates,
+  so the public part (20% of the Full score) includes items used for selection. The private parts
+  were never available to us.
 
 - **Public items (231): our measurement, unofficial; not a JevBench rank.** Three fresh servers as in
   the Quickstart through the official harness at commit `bb05a33`, run once after the manifest was
@@ -230,9 +261,9 @@ same architecture and serving command.
 ## Limitations and risks
 
 - The gains over Bobcat 1.2 are small; most single comparisons are inside their 95% intervals.
-- The Decision Index figures above are our runs of the public kit on its public items; half of them
-  were used to choose among candidates, so they are optimistic. The official index adds private sets
-  only the maintainers can run.
+- The Decision Index half-suite figure (59.18) is our run of the public kit on its public items, and
+  those items were used to choose among candidates, so it is optimistic. The official Full score
+  (62.8) adds the maintainers' private sets; its public part includes the same selection items.
 - Tool-call review is now trained (it was held out in 1.2); the transfer check moved to the
   `typed-decisions` set.
 - Wrong answers planted in a document under review still win often on the external-document screening

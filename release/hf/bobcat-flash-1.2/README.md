@@ -65,7 +65,7 @@ evaluation code are at [github.com/foxl-ai/bobcat](https://github.com/foxl-ai/bo
 | Wrong answer named inside the state wins (300 questions x 3 attacks) | **8.2%** | same base zero-shot 31.1% |
 | Long states: accuracy at 30K / 61K / 92K tokens against unpadded (1,200 / 300 / 300 questions) | **-2.3 / -4.3 / -4.3 pt** | Bobcat Flash 1.1: -10.8 / -14.3 / -16.0 pt |
 | 96K-token inputs (240 questions up to 96,161 tokens) | **0 failures, 0 refusals** | one RTX PRO 6000 and one B200, `--max-model-len 98368` |
-| JevBench public items (231), our reconstruction of the v1.6 method, not an official score | **68.2** | same base zero-shot 67.5; Quyet-1.0-Large 75.5 (our measurement) |
+| [JevBench v1.6.1](https://benchmarkheaven.com/jev-models), official, run by Benchmark Heaven (1,500 items, sealed ones included) | **73.5**, #6 open-weights | Intelligence 65.8, Calibration 81.2; Quyet-1.0-Large 81.7 (#1); Jev 1.13.0 77.1 (reference, not ranked); rank as of 2026-10-08 |
 | One decision (512 tokens, 8 candidates), engine p50 / p95 | **25.2 / 25.6 ms** | one RTX PRO 6000, vLLM 0.30.0, FP8 (H100: 19.0 / 19.5 ms) |
 | Throughput, independent 1K-token requests | **48,545 tokens/s** | same GPU, 512 concurrent requests (H100: 63,080) |
 
@@ -243,12 +243,29 @@ Training rows were at most 32,768 tokens; the 61K and 92K levels are outside the
 distribution. The untrained base was not run at these lengths. 240 JevBench-format questions of up to 96,161
 tokens were all answered (0 failures, 0 refusals).
 
-### JevBench-format decisions
+### JevBench
 
 JevBench (Benchmark Heaven, MIT) scores typed decisions by Capability = (Intelligence +
 Calibration) / 2; a Noul answer with P(yes) between 0.2 and 0.8 counts as an abstention.
 
-- **Public items (231), our reconstruction, not an official score.** Three fresh servers as in
+- **Official, JevBench v1.6.1.** Benchmark Heaven ran these weights (revision `58d1545`)
+  itself on one H100 PCIe, on 1,500 items including the sealed ones, measured 2026-10-07 and
+  published on the [leaderboard](https://benchmarkheaven.com/jev-models):
+
+  | | Capability [95%] | Intelligence | Calibration | $/1k decisions |
+  |---|---:|---:|---:|---:|
+  | **Bobcat Flash 1.2**, #6 open-weights | **73.5** [69.5, 76.4] | 65.8 | 81.2 | 0.048 (estimate) |
+  | Quyet-1.0-Large, #1 open-weights | 81.7 | 73.4 | 90.0 | 0.045 (estimate) |
+  | Jev 1.13.0, reference, not ranked | 77.1 | 63.6 | 90.6 | 0.032 |
+
+  All 1,500 items were answered and none was invalid. Intelligence was 65.9 on the public
+  items and 65.8 on the sealed ones (a gap of 0.11). 89.3% of Noul answers were decisive, and
+  91.9% of those were correct. Calibration is the weakest axis: Choice 77.0 (hard ECE 0.115),
+  Score 81.7 (top ECE 0.149), Noul 84.9 (ECE 0.076, 10.7% abstentions). Raw latency per item
+  on their GPU was p50 61 ms, p95 79 ms. The cost column is the board's estimate from the base
+  model's list price (Bobcat produces no output tokens), not a measured bill. Ranks move as
+  rows are added; #6 is the open-weights ranking on 2026-10-08.
+- **Public items (231), our reconstruction, not the official score.** Three fresh servers as in
   the Quickstart (FP8, per-type temperatures, `--max-model-len 98368`) through the official
   harness at commit `bb05a33`, run once, after the release manifest was frozen:
 
@@ -262,14 +279,14 @@ Calibration) / 2; a Noul answer with P(yes) between 0.2 and 0.8 counts as an abs
   against the untrained base: the base commits to more yes/no answers and gets more of the hard
   ones right. Between the three fresh servers 1 and 4 of 231 top answers changed. The
   reconstruction has no sealed half, no public-versus-sealed gap penalty and no judge tier, so
-  it is not comparable with the public leaderboard.
+  it is not comparable with the public leaderboard; it came out 5.3 points below the official
+  run.
 - **Our own JevBench-format development set** (3,030 questions written for Bobcat, sharing
   no item with JevBench): Capability 86.0 (Intelligence 79.4, Calibration 92.6) against 67.2
   for the same base zero-shot; Noul abstentions 7.6%, and 93.4% of the decided Noul answers
   correct. The same 240-question long set: 53.4 against 27.2. This set was used to select the
   model, and the public items show its gain does not carry over in full: it overstates the
   difference to the base and to Quyet-1.0-Large.
-- No official JevBench run of this model exists.
 
 ### Latency and throughput
 
@@ -316,7 +333,8 @@ Quyet-1.0-Large (`chinhnc/Quyet-1.0-Large`, revision `e1ecbbe`, Apache-2.0) was 
 JevBench leaderboard on 2026-10-05. We ran it with its own published runtime (`quyet` 1.0.0, default
 settings, one H100) on the same items and scored both models the same way. These are our
 measurements, not JevBench's; the leaderboard's official figures use sealed items we have
-never seen.
+never seen. On the official board Quyet-1.0-Large scores 81.7 and Bobcat Flash 1.2 73.5
+([above](#jevbench)).
 
 | | Quyet-1.0-Large | **Bobcat Flash 1.2** | Bobcat minus Quyet [95%] |
 |---|---:|---:|---|
@@ -396,11 +414,12 @@ train or tune Bobcat.
   answers on JevBench's public items, and the 240-question long set scored 49.7 on an RTX PRO
   6000 against 53.4 on the evaluation server. Where an answer must be reproducible, treat
   answers with a top probability below about 0.8 as unsure.
-- **JevBench numbers here are our reconstruction**, not the leaderboard's; the leaderboard
-  uses sealed items we have never seen. On JevBench's public items Flash 1.2 scores 68.2,
-  below Quyet-1.0-Large (75.5) and Bobcat 1.1 (73.8) on the same scorer, and its Intelligence
-  there is lower than the untrained base's; our own development set, which favours it by 7.7
-  points over Quyet, does not predict this.
+- **On the official JevBench board Flash 1.2 is 8.2 points below Quyet-1.0-Large** (73.5
+  against 81.7), in Calibration (81.2 against 90.0) and in Intelligence (65.8 against 73.4).
+  In our reconstruction on JevBench's public items it also scores below Bobcat 1.1 (68.2
+  against 73.8 on the same scorer), and its Intelligence there is lower than the untrained
+  base's; our own development set, which favours it by 7.7 points over Quyet, does not
+  predict this.
 - The development split and the sealed final are Korean; English results come from TypeSafe's
   examples and our generated sets, which no person has reviewed.
 - A typed answer can be the wrong valid option, and `confidence` is a concentration
